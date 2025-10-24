@@ -1,0 +1,534 @@
+<!-- Business Information Section -->
+<template name="businessInformation">
+  <div class="tab-content {{hiddenUnless (isActiveTab 'business')}}" data-tab="business">
+    <h3 class="subtitle">Business Information</h3>
+    
+    <!-- Economic Nexus Configuration -->
+    <div class="field">
+      <label class="label">
+        How many jurisdictions should we add economic nexus for? (0-46) *
+        <span class="icon has-tooltip-arrow has-tooltip-right" data-tooltip="Your home state will always be included. Enter additional states for economic nexus registration (0 for home state only, up to 46 for maximum coverage).">
+          <i class="fas fa-info-circle"></i>
+        </span>
+      </label>
+      <div class="control">
+        <input class="input" type="number" name="kintsugiConfigurations.economicNexusStates" value="{{#if formData.kintsugiConfigurations.economicNexusStates}}{{formData.kintsugiConfigurations.economicNexusStates}}{{else}}0{{/if}}" min="0" max="46" required>
+      </div>
+    </div>
+    
+    <!-- Environment Selection -->
+    <div class="field">
+      <label class="label">
+        Which environment in Kintsugi should we use? *
+        <span class="icon has-tooltip-arrow has-tooltip-right" data-tooltip="Choose which Kintsugi organization/API key from your profile to use. Development uses dev-api.trykintsugi.com, Production uses api.trykintsugi.com">
+          <i class="fas fa-info-circle"></i>
+        </span>
+      </label>
+      <div class="control">
+        <label class="radio">
+          <input type="radio" name="kintsugiConfigurations.environment" value="development" {{checkedIf (isEnvironmentSelected 'development')}}>
+          Development
+        </label>
+        <br>
+        <label class="radio">
+          <input type="radio" name="kintsugiConfigurations.environment" value="production" {{checkedIf (isEnvironmentSelected 'production')}}>
+          Production
+        </label>
+      </div>
+    </div>
+
+    <hr>
+    
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Business FEIN *</label>
+          <div class="control">
+            <input class="input" type="text" name="businessFEIN" value="{{formData.businessFEIN}}" placeholder="XX-XXXXXXX" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Business Legal Entity *</label>
+          <div class="control">
+            <input class="input" type="text" name="businessLegalEntity" value="{{formData.businessLegalEntity}}" placeholder="Legal entity name" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Business D/B/A</label>
+          <div class="control">
+            <input class="input" type="text" name="businessDBA" value="{{formData.businessDBA}}" placeholder="Doing business as">
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">State of Incorporation *</label>
+          <div class="control">
+            <div class="select is-fullwidth">
+              <select name="stateOfIncorporation">
+                <option value="">Select State</option>
+                {{#each states}}
+                  <option value="{{this}}" {{selectedIf this ../formData.stateOfIncorporation}}>{{this}}</option>
+                {{/each}}
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Date of Incorporation *</label>
+          <div class="control">
+            <input class="input" type="date" name="dateOfIncorporation" value="{{formatDateInput formData.dateOfIncorporation}}" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">State Business Entity ID/Number *</label>
+          <div class="control">
+            <input class="input" type="text" name="stateBusinessEntityId" value="{{formData.stateBusinessEntityId}}" placeholder="Entity ID" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="subtitle is-5">Business Address</h4>
+    <div class="columns">
+      <div class="column is-8">
+        <div class="field">
+          <label class="label">Street Address *</label>
+          <div class="control">
+            <input class="input" type="text" name="businessAddress.street" value="{{formData.businessAddress.street}}" placeholder="Street address" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">City *</label>
+          <div class="control">
+            <input class="input" type="text" name="businessAddress.city" value="{{formData.businessAddress.city}}" placeholder="City" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">State *</label>
+          <div class="control">
+            <div class="select is-fullwidth">
+              <select name="businessAddress.state">
+                <option value="">Select State</option>
+                {{#each states}}
+                  <option value="{{this}}" {{selectedIf this ../formData.businessAddress.state}}>{{this}}</option>
+                {{/each}}
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">ZIP Code *</label>
+          <div class="control">
+            <input class="input" type="text" name="businessAddress.zipCode" value="{{formData.businessAddress.zipCode}}" placeholder="ZIP Code" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Website Address</label>
+          <div class="control">
+            <input class="input" type="url" name="websiteAddress" value="{{formData.websiteAddress}}" placeholder="https://example.com">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="subtitle is-5">Business Details</h4>
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Business Structure *</label>
+          <div class="control">
+            <div class="select is-fullwidth">
+              <select name="businessStructure">
+                <option value="">Select Structure</option>
+                {{#each businessStructures}}
+                  <option value="{{value}}" {{selectedIf value ../formData.businessStructure}}>{{label}}</option>
+                {{/each}}
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">NAISC Code *</label>
+          <div class="control">
+            <input class="input" type="text" name="naiscCode" value="{{formData.naiscCode}}" placeholder="NAISC Code" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Standard Industry Code (CIC) *</label>
+          <div class="control">
+            <input class="input" type="text" name="standardIndustryCode" value="{{formData.standardIndustryCode}}" placeholder="SIC Code" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="label">Description of Business Activities *</label>
+      <div class="control">
+        <textarea class="textarea" name="businessActivitiesDescription" placeholder="Describe business activities" required>{{formData.businessActivitiesDescription}}</textarea>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Accounting Method *</label>
+          <div class="control">
+            <div class="select is-fullwidth">
+              <select name="accountingMethod" required>
+                <option value="">Select Method</option>
+                <option value="Cash" {{selectedIf "Cash" formData.accountingMethod}}>Cash</option>
+                <option value="Accrual" {{selectedIf "Accrual" formData.accountingMethod}}>Accrual</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Fiscal Year End Date *</label>
+          <div class="control">
+            <input class="input" type="date" name="fiscalYearEndDate" value="{{formatDateInput formData.fiscalYearEndDate}}" required>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Contact Party Information Section -->
+<template name="contactPartyInformation">
+  <div class="tab-content {{hiddenUnless (isActiveTab 'contact')}}" data-tab="contact">
+    <h3 class="subtitle">Contact Party Information</h3>
+    
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Contact Name *</label>
+          <div class="control">
+            <input class="input" type="text" name="contactParty.name" value="{{formData.contactParty.name}}" placeholder="Full name" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Contact Title *</label>
+          <div class="control">
+            <input class="input" type="text" name="contactParty.title" value="{{formData.contactParty.title}}" placeholder="Job title" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Contact Email *</label>
+          <div class="control">
+            <input class="input" type="email" name="contactParty.email" value="{{formData.contactParty.email}}" placeholder="email@example.com" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Contact Phone Number *</label>
+          <div class="control">
+            <input class="input" type="tel" name="contactParty.phoneNumber" value="{{formData.contactParty.phoneNumber}}" placeholder="(555) 123-4567" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Date of Birth *</label>
+          <div class="control">
+            <input class="input" type="date" name="contactParty.dateOfBirth" value="{{formatDateInput formData.contactParty.dateOfBirth}}" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Social Security Number *</label>
+          <div class="control">
+            <input class="input" type="text" name="contactParty.ssn" value="{{formData.contactParty.ssn}}" placeholder="XXX-XX-XXXX" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Driver's License/Passport *</label>
+          <div class="control">
+            <input class="input" type="text" name="contactParty.driverLicenseOrPassport" value="{{formData.contactParty.driverLicenseOrPassport}}" placeholder="License number" required>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Bank Account Information Section -->
+<template name="bankAccountInformation">
+  <div class="tab-content {{hiddenUnless (isActiveTab 'bank')}}" data-tab="bank">
+    <h3 class="subtitle">Bank Account Information</h3>
+    
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Bank Name *</label>
+          <div class="control">
+            <input class="input" type="text" name="bankAccount.bankName" value="{{formData.bankAccount.bankName}}" placeholder="e.g. Chase Bank, Wells Fargo" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Account Holder Name *</label>
+          <div class="control">
+            <input class="input" type="text" name="bankAccount.accountHolderName" value="{{formData.bankAccount.accountHolderName}}" placeholder="Name on account" required>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Account Type *</label>
+          <div class="control">
+            <div class="select is-fullwidth">
+              <select name="bankAccount.accountType" required>
+                <option value="">Select Account Type</option>
+                <option value="CHECKING" {{selectedIf "CHECKING" formData.bankAccount.accountType}}>Business Checking</option>
+                <option value="SAVINGS" {{selectedIf "SAVINGS" formData.bankAccount.accountType}}>Business Savings</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Routing Number *</label>
+          <div class="control">
+            <input class="input" type="text" name="bankAccount.routing" value="{{formData.bankAccount.routing}}" placeholder="9 digit routing number" maxlength="9" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Account Number *</label>
+          <div class="control">
+            <input class="input" type="text" name="bankAccount.accountNumber" value="{{formData.bankAccount.accountNumber}}" placeholder="Account number" required>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Responsible Party Information Section -->
+<template name="responsiblePartyInformation">
+  <div class="tab-content {{hiddenUnless (isActiveTab 'responsible')}}" data-tab="responsible">
+    <h3 class="subtitle">Responsible Party Information</h3>
+    
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Responsible Party Name *</label>
+          <div class="control">
+            <input class="input" type="text" name="responsibleParty.name" value="{{formData.responsibleParty.name}}" placeholder="Full name" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Title *</label>
+          <div class="control">
+            <input class="input" type="text" name="responsibleParty.title" value="{{formData.responsibleParty.title}}" placeholder="Job title" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Ownership % *</label>
+          <div class="control">
+            <input class="input" type="number" name="responsibleParty.ownershipPercentage" value="{{formData.responsibleParty.ownershipPercentage}}" placeholder="0-100" min="0" max="100" step="0.01" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Email *</label>
+          <div class="control">
+            <input class="input" type="email" name="responsibleParty.email" value="{{formData.responsibleParty.email}}" placeholder="email@example.com" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Phone Number *</label>
+          <div class="control">
+            <input class="input" type="tel" name="responsibleParty.phoneNumber" value="{{formData.responsibleParty.phoneNumber}}" placeholder="(555) 123-4567" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="subtitle is-5">Responsible Party Address</h4>
+    <div class="columns">
+      <div class="column is-8">
+        <div class="field">
+          <label class="label">Street Address *</label>
+          <div class="control">
+            <input class="input" type="text" name="responsibleParty.address.street" value="{{formData.responsibleParty.address.street}}" placeholder="Street address" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">City *</label>
+          <div class="control">
+            <input class="input" type="text" name="responsibleParty.address.city" value="{{formData.responsibleParty.address.city}}" placeholder="City" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">State *</label>
+          <div class="control">
+            <div class="select is-fullwidth">
+              <select name="responsibleParty.address.state">
+                <option value="">Select State</option>
+                {{#each states}}
+                  <option value="{{this}}" {{selectedIf this ../formData.responsibleParty.address.state}}>{{this}}</option>
+                {{/each}}
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">ZIP Code *</label>
+          <div class="control">
+            <input class="input" type="text" name="responsibleParty.address.zipCode" value="{{formData.responsibleParty.address.zipCode}}" placeholder="ZIP Code" required>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">Date of Birth *</label>
+          <div class="control">
+            <input class="input" type="date" name="responsibleParty.dateOfBirth" value="{{formatDateInput formData.responsibleParty.dateOfBirth}}" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">US Citizen *</label>
+          <div class="control">
+            <div class="select is-fullwidth">
+              <select name="responsibleParty.isUSCitizen">
+                <option value="">Select</option>
+                <option value="true" {{selectedIf true formData.responsibleParty.isUSCitizen}}>Yes</option>
+                <option value="false" {{selectedIf false formData.responsibleParty.isUSCitizen}}>No</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <label class="label">SSN *</label>
+          <div class="control">
+            <input class="input" type="text" name="responsibleParty.ssn" value="{{formData.responsibleParty.ssn}}" placeholder="XXX-XX-XXXX" required>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <label class="label">Driver's License or Passport Number *</label>
+          <div class="control">
+            <input class="input" type="text" name="responsibleParty.driverLicenseOrPassport" value="{{formData.responsibleParty.driverLicenseOrPassport}}" placeholder="License/Passport number" required>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Kintsugi Configurations Section -->
+<template name="kintsugiConfigurations">
+  <div class="tab-content {{hiddenUnless (isActiveTab 'kintsugi')}}" data-tab="kintsugi">
+    <h3 class="subtitle">Kintsugi Configuration Settings</h3>
+    
+    <div class="columns">
+      <div class="column">
+        <div class="field">
+          <div class="control">
+            <label class="checkbox">
+              <input type="checkbox" name="kintsugiConfigurations.enableSalesTaxCalculations" {{checkedIf formData.kintsugiConfigurations.enableSalesTaxCalculations}}>
+              Enable sales tax calculations?
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="field">
+          <div class="control">
+            <label class="checkbox">
+              <input type="checkbox" name="kintsugiConfigurations.enableTransactionSync" {{checkedIf formData.kintsugiConfigurations.enableTransactionSync}}>
+              Enable transaction sync?
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <!-- Empty column for alignment -->
+      </div>
+    </div>
+  </div>
+</template> 

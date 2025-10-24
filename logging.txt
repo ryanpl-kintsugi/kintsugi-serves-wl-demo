@@ -1,0 +1,2407 @@
+
+🔍 Loading dashboard data for client: {_id: 'K9oLc8RdxrLGf577Z', businessFEIN: '53-8680125', businessLegalEntity: 'Riverside Manufacturing', businessDBA: 'Riverside Manufacturing DBA', stateOfIncorporation: 'UT', …}
+main.js:1274 🔍 Kintsugi config: {organizationId: 'orgn_9c9iuN6sdZsQ4', apiKey: '83895fc574650ad91beada25919aa6729bc04964aef5d72626cfbbf357adbcfbde7b008c74118411516d46c9a5be9a5f', enableSalesTaxCalculations: true, enableTransactionSync: true}
+main.js:1283 ✅ Kintsugi configuration found - loading data
+main.js:777 Client dashboard rendered, initializing navigation...
+main.js:1406 Initializing dashboard navigation...
+main.js:1462 Observing section: notifications
+main.js:1462 Observing section: current-filings
+main.js:1462 Observing section: past-filings
+main.js:1462 Observing section: transactions
+main.js:1320 Current filings loaded: {success: true, data: Array(40), total: 40}
+main.js:1327 Available filings with end dates:
+main.js:1329 Filing: California,, endDate: 2025-05-31
+main.js:1329 Filing: California,, endDate: 2025-04-30
+main.js:1329 Filing: California,, endDate: 2025-06-30
+main.js:1329 Filing: Colorado,, endDate: 2025-03-31
+main.js:1329 Filing: Colorado,, endDate: 2025-06-30
+main.js:1329 Filing: Florida,, endDate: 2025-04-30
+main.js:1329 Filing: Florida,, endDate: 2025-05-31
+main.js:1329 Filing: Florida,, endDate: 2025-06-30
+main.js:1329 Filing: Illinois,, endDate: 2025-04-30
+main.js:1329 Filing: Illinois,, endDate: 2025-05-31
+main.js:1329 Filing: Illinois,, endDate: 2025-06-30
+main.js:1329 Filing: Massachusetts, endDate: 2025-04-30
+main.js:1329 Filing: Massachusetts, endDate: 2025-05-31
+main.js:1329 Filing: Massachusetts, endDate: 2025-06-30
+main.js:1329 Filing: Maryland, endDate: 2025-06-30
+main.js:1329 Filing: Michigan, endDate: 2025-03-31
+main.js:1329 Filing: Michigan, endDate: 2025-06-30
+main.js:1329 Filing: North Carolina, endDate: 2025-03-31
+main.js:1329 Filing: North Carolina, endDate: 2025-06-30
+main.js:1329 Filing: New Jersey, endDate: 2025-04-30
+main.js:1329 Filing: New Jersey, endDate: 2025-05-31
+main.js:1329 Filing: New Jersey, endDate: 2025-06-30
+main.js:1329 Filing: New York, endDate: 2025-04-30
+main.js:1329 Filing: New York, endDate: 2025-05-31
+main.js:1329 Filing: New York, endDate: 2025-06-30
+main.js:1329 Filing: Pennsylvania, endDate: 2025-04-30
+main.js:1329 Filing: Pennsylvania, endDate: 2025-05-31
+main.js:1329 Filing: Pennsylvania, endDate: 2025-06-30
+main.js:1329 Filing: Tennessee, endDate: 2025-04-30
+main.js:1329 Filing: Tennessee, endDate: 2025-05-31
+main.js:1329 Filing: Tennessee, endDate: 2025-06-30
+main.js:1329 Filing: Texas, endDate: 2025-05-31
+main.js:1329 Filing: Texas, endDate: 2025-03-31
+main.js:1329 Filing: Texas, endDate: 2025-04-30
+main.js:1329 Filing: Texas, endDate: 2025-06-30
+main.js:1329 Filing: Washington, endDate: 2025-04-30
+main.js:1329 Filing: Washington, endDate: 2025-05-31
+main.js:1329 Filing: Washington, endDate: 2025-06-30
+main.js:1329 Filing: Wisconsin, endDate: 2025-03-31
+main.js:1329 Filing: Wisconsin, endDate: 2025-06-30
+main.js:1331 Looking for filings with endDate: 2025-06-30
+main.js:1337 Filtered current filings: 15 of 40 filings due on 2025-06-30
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_x8bGgEAWiSiqo', stateName: 'California,', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_TrpYsveVjoLKW', stateName: 'Colorado,', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_GVdsBP6kMCx78', stateName: 'Florida,', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_yqjpeQevMrydD', stateName: 'Illinois,', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_SdTs82EPa6fK9', stateName: 'Massachusetts', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_jHqSrrV4hvwSd', stateName: 'Maryland', countryCode: 'US', startDate: '2025-01-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_U2SBByzvYu4uB', stateName: 'Michigan', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_tDC3iuFgUyXT9', stateName: 'North Carolina', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_vGfy5H7F3AQ99', stateName: 'New Jersey', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_awDEJc7uoq2Zv', stateName: 'New York', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_q6X8g322atXRU', stateName: 'Pennsylvania', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_4tFiugCgLtCRY', stateName: 'Tennessee', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_F8Uxd9iNqLg2i', stateName: 'Texas', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_p2PgD4zu7JsC8', stateName: 'Washington', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_5fcUsoMN6iJHy', stateName: 'Wisconsin', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1312
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:1371 Past filings loaded: {success: true, data: Array(41), total: 41}
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_euEKabp7V9SJW', stateName: 'California,', countryCode: 'US', startDate: '2025-03-01', endDate: '2025-05-31', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1121 Exception in Template.filingsTable filedOnDisplay: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filedOnDisplay (meteor://💻app:543:41)
+    at http://localhost:3000/packages/blaze.js?hash=7597318a8bad3a06a6490a35c8dd0b07133c971e:2807:16
+    at http://localhost:3000/packages/blaze.js?hash=7597318a8bad3a06a6490a35c8dd0b07133c971e:1525:16
+    at http://localhost:3000/packages/blaze.js?hash=7597318a8bad3a06a6490a35c8dd0b07133c971e:2854:53
+    at Function._withTemplateInstanceFunc (http://localhost:3000/packages/blaze.js?hash=7597318a8bad3a06a6490a35c8dd0b07133c971e:3525:14)
+    at http://localhost:3000/packages/blaze.js?hash=7597318a8bad3a06a6490a35c8dd0b07133c971e:2853:27
+    at http://localhost:3000/packages/spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at http://localhost:3000/packages/spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (http://localhost:3000/packages/spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39)
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_n7V8Ehj9VpJBS', stateName: 'California,', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-04-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_x8bGgEAWiSiqo', stateName: 'California,', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_JoX5gttzj5o9r', stateName: 'Colorado,', countryCode: 'US', startDate: '2025-01-01', endDate: '2025-03-31', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_TrpYsveVjoLKW', stateName: 'Colorado,', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_2SuEPcouNFe5i', stateName: 'Florida,', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-04-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_qP5zchWWRoPWr', stateName: 'Florida,', countryCode: 'US', startDate: '2025-05-01', endDate: '2025-05-31', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_GVdsBP6kMCx78', stateName: 'Florida,', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_B4k3zj9UmsrGD', stateName: 'Illinois,', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-04-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_wTn3koc5QPYyZ', stateName: 'Illinois,', countryCode: 'US', startDate: '2025-05-01', endDate: '2025-05-31', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_yqjpeQevMrydD', stateName: 'Illinois,', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_JsgzsJUdaTo6P', stateName: 'Indiana,', countryCode: 'US', startDate: '2024-12-01', endDate: '2024-12-31', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_8dPk3vw9U9WgL', stateName: 'Massachusetts', countryCode: 'US', startDate: '2025-04-01', endDate: '2025-04-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_GTQkybpVZ4JL5', stateName: 'Massachusetts', countryCode: 'US', startDate: '2025-05-01', endDate: '2025-05-31', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:535 Date formatting error: RangeError: Value 02-digit out of range for Date.prototype.toLocaleDateString options property day
+    at Date.toLocaleDateString (<anonymous>)
+    at Object.filingPeriodRange (main.js:523:57)
+    at lookup.js:61:16
+    at exceptions.js:58:16
+    at lookup.js:113:53
+    at Function._withTemplateInstanceFunc (template.js:492:14)
+    at lookup.js:112:27
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204:18
+    at spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103:25
+    at Object.mustache (spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107:39) {id: 'file_SdTs82EPa6fK9', stateName: 'Massachusetts', countryCode: 'US', startDate: '2025-06-01', endDate: '2025-06-30', …}
+filingPeriodRange @ main.js:535
+(anonymous) @ lookup.js:61
+(anonymous) @ exceptions.js:58
+(anonymous) @ lookup.js:113
+(anonymous) @ template.js:492
+(anonymous) @ lookup.js:112
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:204
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:103
+(anonymous) @ spacebars.js?hash=986169e53e97e70e23543cafe4e00fa0762d2ef4:107
+(anonymous) @ app.js?hash=62d4ecf8c4b27c317238451857c6329214cc2972:1446
+doRender @ view.js:358
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+Computation @ tracker.js:211
+(anonymous) @ tracker.js:602
+(anonymous) @ view.js:216
+(anonymous) @ view.js:352
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+(anonymous) @ view.js:351
+materializeDOMInner @ materializer.js:87
+(anonymous) @ materializer.js:25
+(anonymous) @ materializer.js:34
+doMaterialize @ view.js:364
+(anonymous) @ tracker.js:640
+(anonymous) @ tracker.js:625
+doRender @ view.js:362
+(anonymous) @ view.js:206
+(anonymous) @ template.js:492
+(anonymous) @ view.js:204
+(anonymous) @ view.js:555
+viewAutorun @ view.js:203
+(anonymous) @ tracker.js:331
+(anonymous) @ tracker.js:640
+_compute @ tracker.js:330
+_recompute @ tracker.js:352
+(anonymous) @ tracker.js:523
+onGlobalMessage @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:469
+postMessage
+setImmediate @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:489
+requireFlush @ tracker.js:124
+invalidate @ tracker.js:285
+changed @ tracker.js:450
+(anonymous) @ reactive-var.js?hash=5b573cf83e2766e69c5621feedd2f4eeeb6c4e0c:110
+eval @ main.js:1363
+(anonymous) @ meteor.js?hash=efab427f990044cd5eda0dccf88cdcc5b07b7197:1456
+_maybeInvokeCallback @ method_invoker.js:52
+receiveResult @ method_invoker.js:71
+_livedata_result @ message_processors.js:275
+(anonymous) @ livedata_connection.js:284
+_routeMessage @ connection_stream_handlers.js:84
+onMessage @ connection_stream_handlers.js:42
+(anonymous) @ livedata_connection.js:273
+(anonymous) @ browser.js:185
+forEachCallback @ common.js:30
+(anonymous) @ browser.js:184
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2
+(anonymous) @ sockjs-1.6.1-min-.js:2Understand this error
+main.js:1398 Transactions loaded: {success: true, data: Array(50), total: 10079}

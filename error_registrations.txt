@@ -1,0 +1,1117 @@
+20250805-16:55:34.567(-6)? 🚀 kintsugi.createEconomicNexusRegistrations called for client: TEST7 Horizon Technology Partners
+I20250805-16:55:34.567(-6)? 📤 Full Client Data for Economic Nexus Registrations: {
+I20250805-16:55:34.567(-6)?   "kintsugiConfigurations": {
+I20250805-16:55:34.567(-6)?     "economicNexusStates": 3,
+I20250805-16:55:34.567(-6)?     "environment": "development",
+I20250805-16:55:34.567(-6)?     "enableSalesTaxCalculations": true,
+I20250805-16:55:34.567(-6)?     "enableTransactionSync": true,
+I20250805-16:55:34.567(-6)?     "organizationId": "orgn_LXbGwSmsTkgzh",
+I20250805-16:55:34.567(-6)?     "apiKey": "761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6"
+I20250805-16:55:34.567(-6)?   },
+I20250805-16:55:34.567(-6)?   "businessFEIN": "35-5829337",
+I20250805-16:55:34.567(-6)?   "businessLegalEntity": "TEST7 Horizon Technology Partners",
+I20250805-16:55:34.567(-6)?   "businessDBA": "Horizon Technology Partners DBA",
+I20250805-16:55:34.567(-6)?   "stateOfIncorporation": "HI",
+I20250805-16:55:34.567(-6)?   "dateOfIncorporation": "2001-03-24T00:00:00.000Z",
+I20250805-16:55:34.567(-6)?   "stateBusinessEntityId": "ST314493",
+I20250805-16:55:34.567(-6)?   "businessAddress": {
+I20250805-16:55:34.567(-6)?     "street": "3070 Park Avenue",
+I20250805-16:55:34.567(-6)?     "city": "Bristol",
+I20250805-16:55:34.567(-6)?     "state": "HI",
+I20250805-16:55:34.567(-6)?     "zipCode": "24917"
+I20250805-16:55:34.567(-6)?   },
+I20250805-16:55:34.567(-6)?   "websiteAddress": "https://www.horizontechnolo.biz",
+I20250805-16:55:34.567(-6)?   "businessStructure": "S_CORPORATION",
+I20250805-16:55:34.567(-6)?   "naiscCode": "111350",
+I20250805-16:55:34.567(-6)?   "standardIndustryCode": "0111",
+I20250805-16:55:34.567(-6)?   "businessActivitiesDescription": "Horizon Technology Partners provides professional services and consulting to clients across various industries, focusing on delivering high-quality solutions and exceptional customer service.",
+I20250805-16:55:34.568(-6)?   "accountingMethod": "Accrual",
+I20250805-16:55:34.568(-6)?   "fiscalYearEndDate": "2024-12-31T00:00:00.000Z",
+I20250805-16:55:34.568(-6)?   "contactParty": {
+I20250805-16:55:34.568(-6)?     "name": "James Lopez",
+I20250805-16:55:34.568(-6)?     "title": "President",
+I20250805-16:55:34.568(-6)?     "email": "james.lopez@gmail.com",
+I20250805-16:55:34.568(-6)?     "phoneNumber": "(301) 795-9361",
+I20250805-16:55:34.568(-6)?     "dateOfBirth": "1953-06-17T00:00:00.000Z",
+I20250805-16:55:34.568(-6)?     "ssn": "707-34-2008",
+I20250805-16:55:34.568(-6)?     "driverLicenseOrPassport": "DL35286601"
+I20250805-16:55:34.568(-6)?   },
+I20250805-16:55:34.568(-6)?   "bankAccount": {
+I20250805-16:55:34.568(-6)?     "bankName": "KeyBank",
+I20250805-16:55:34.568(-6)?     "accountHolderName": "Horizon Technology Partners",
+I20250805-16:55:34.570(-6)?     "accountType": "SAVINGS",
+I20250805-16:55:34.570(-6)?     "routing": "782543940",
+I20250805-16:55:34.570(-6)?     "accountNumber": "4577076874"
+I20250805-16:55:34.570(-6)?   },
+I20250805-16:55:34.570(-6)?   "responsibleParty": {
+I20250805-16:55:34.570(-6)?     "name": "Nicole Garcia",
+I20250805-16:55:34.570(-6)?     "title": "Founder",
+I20250805-16:55:34.570(-6)?     "ownershipPercentage": 100,
+I20250805-16:55:34.570(-6)?     "email": "nicole.garcia@company.com",
+I20250805-16:55:34.570(-6)?     "phoneNumber": "(910) 500-4241",
+I20250805-16:55:34.570(-6)?     "address": {
+I20250805-16:55:34.570(-6)?       "street": "3907 Fourth Street",
+I20250805-16:55:34.570(-6)?       "city": "Chester",
+I20250805-16:55:34.570(-6)?       "state": "GA",
+I20250805-16:55:34.570(-6)?       "zipCode": "84204"
+I20250805-16:55:34.570(-6)?     },
+I20250805-16:55:34.570(-6)?     "dateOfBirth": "1988-11-16T00:00:00.000Z",
+I20250805-16:55:34.570(-6)?     "isUSCitizen": true,
+I20250805-16:55:34.570(-6)?     "ssn": "693-20-9126",
+I20250805-16:55:34.570(-6)?     "driverLicenseOrPassport": "DL33399186"
+I20250805-16:55:34.570(-6)?   }
+I20250805-16:55:34.570(-6)? }
+I20250805-16:55:34.570(-6)? 🔍 Home State Lookup: {
+I20250805-16:55:34.570(-6)?   businessAddressState: 'HI',
+I20250805-16:55:34.570(-6)?   businessAddressStateType: 'string',
+I20250805-16:55:34.570(-6)?   availableStates: [
+I20250805-16:55:34.571(-6)?     'AL', 'AK', 'AZ', 'AR', 'CA', 'CO',
+I20250805-16:55:34.571(-6)?     'CT', 'DC', 'FL', 'GA', 'HI', 'ID',
+I20250805-16:55:34.571(-6)?     'IL', 'IN', 'IA', 'KS', 'KY', 'LA',
+I20250805-16:55:34.571(-6)?     'ME', 'MD', 'MA', 'MI', 'MN', 'MS',
+I20250805-16:55:34.571(-6)?     'MO', 'NE', 'NV', 'NJ', 'NM', 'NY',
+I20250805-16:55:34.571(-6)?     'NC', 'ND', 'OH', 'OK', 'PA', 'RI',
+I20250805-16:55:34.571(-6)?     'SC', 'SD', 'TN', 'TX', 'UT', 'VT',
+I20250805-16:55:34.571(-6)?     'VA', 'WA', 'WV', 'WI', 'WY'
+I20250805-16:55:34.571(-6)?   ],
+I20250805-16:55:34.571(-6)?   fullBusinessAddress: {
+I20250805-16:55:34.571(-6)?     street: '3070 Park Avenue',
+I20250805-16:55:34.571(-6)?     city: 'Bristol',
+I20250805-16:55:34.571(-6)?     state: 'HI',
+I20250805-16:55:34.571(-6)?     zipCode: '24917'
+I20250805-16:55:34.571(-6)?   }
+I20250805-16:55:34.571(-6)? }
+I20250805-16:55:34.571(-6)? Creating registrations for 4 states: [ 'HI', 'IL', 'MI', 'PA' ]
+I20250805-16:55:34.571(-6)? 📤 Registration API Request for HI: {
+I20250805-16:55:34.571(-6)?   "registrationImportType": "REGULAR",
+I20250805-16:55:34.571(-6)?   "registrationDate": "2003-04-01",
+I20250805-16:55:34.571(-6)?   "registrationEmail": "james.lopez@gmail.com",
+I20250805-16:55:34.571(-6)?   "registrationKey": "",
+I20250805-16:55:34.571(-6)?   "deregistrationKey": "",
+I20250805-16:55:34.571(-6)?   "registrationRequested": "",
+I20250805-16:55:34.571(-6)?   "registrationCompleted": "",
+I20250805-16:55:34.571(-6)?   "deregistrationRequested": "",
+I20250805-16:55:34.571(-6)?   "deregistrationCompleted": "",
+I20250805-16:55:34.571(-6)?   "autoRegistered": false,
+I20250805-16:55:34.571(-6)?   "registrationsRegime": "STANDARD",
+I20250805-16:55:34.571(-6)?   "changeRegimeStatus": "REQUESTED",
+I20250805-16:55:34.571(-6)?   "countryCode": "US",
+I20250805-16:55:34.571(-6)?   "stateCode": "HI",
+I20250805-16:55:34.571(-6)?   "stateName": "Hawaii",
+I20250805-16:55:34.571(-6)?   "filingFrequency": "MONTHLY",
+I20250805-16:55:34.571(-6)?   "filingDays": 15,
+I20250805-16:55:34.571(-6)?   "username": "test7_horizon_technology_partners-hi",
+I20250805-16:55:34.571(-6)?   "comment": "",
+I20250805-16:55:34.571(-6)?   "createFilingsFrom": "2025-08-01",
+I20250805-16:55:34.571(-6)?   "initialSync": false,
+I20250805-16:55:34.571(-6)?   "amountFees": 0,
+I20250805-16:55:34.571(-6)?   "vda": false,
+I20250805-16:55:34.571(-6)?   "imported": false,
+I20250805-16:55:34.571(-6)?   "salesTaxId": "ST-ojt-n3lu",
+I20250805-16:55:34.571(-6)?   "sstImport": false,
+I20250805-16:55:34.571(-6)?   "passwordPlainText": "secret",
+I20250805-16:55:34.571(-6)?   "passwordMetadataPlainText": "secret-meta"
+I20250805-16:55:34.571(-6)? }
+W20250805-16:55:34.733(-6)? (STDERR) ❌ Registration API call failed for HI: BackendSrcRegistrationsResponsesValidationErrorResponse: API error occurred: {"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}],"request$":{},"response$":{},"body$":"{\"detail\":[{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}}]}"}
+W20250805-16:55:34.734(-6)? (STDERR)     at Object.transform (packages/modules.js:4116:12)
+W20250805-16:55:34.734(-6)? (STDERR)     at ZodEffects._parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:3309:39)
+W20250805-16:55:34.734(-6)? (STDERR)     at ZodEffects._parseSync (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:106:29)
+W20250805-16:55:34.734(-6)? (STDERR)     at ZodEffects.safeParse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:135:29)
+W20250805-16:55:34.734(-6)? (STDERR)     at ZodEffects.parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:117:29)
+W20250805-16:55:34.734(-6)? (STDERR)     at safeParseResponse.request.request (packages/modules.js:1844:74)
+W20250805-16:55:34.734(-6)? (STDERR)     at safeParseResponse (packages/modules.js:1869:32)
+W20250805-16:55:34.734(-6)? (STDERR)     at matchFunc (packages/modules.js:1844:28)
+W20250805-16:55:34.734(-6)? (STDERR)     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+W20250805-16:55:34.734(-6)? (STDERR)     at $do (packages/modules.js:25476:22) {
+W20250805-16:55:34.734(-6)? (STDERR)   statusCode: 422,
+W20250805-16:55:34.734(-6)? (STDERR)   body: '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}',
+W20250805-16:55:34.734(-6)? (STDERR)   headers: Headers {
+W20250805-16:55:34.734(-6)? (STDERR)     date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.734(-6)? (STDERR)     'content-type': 'application/json',
+W20250805-16:55:34.734(-6)? (STDERR)     'content-length': '836',
+W20250805-16:55:34.734(-6)? (STDERR)     connection: 'keep-alive',
+W20250805-16:55:34.734(-6)? (STDERR)     'apigw-requestid': 'O2rMGjMZvHcEJ5A='
+W20250805-16:55:34.734(-6)? (STDERR)   },
+W20250805-16:55:34.734(-6)? (STDERR)   contentType: 'application/json',
+W20250805-16:55:34.734(-6)? (STDERR)   rawResponse: Response {
+W20250805-16:55:34.734(-6)? (STDERR)     status: 422,
+W20250805-16:55:34.734(-6)? (STDERR)     statusText: 'Unprocessable Entity',
+W20250805-16:55:34.734(-6)? (STDERR)     headers: Headers {
+W20250805-16:55:34.734(-6)? (STDERR)       date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.734(-6)? (STDERR)       'content-type': 'application/json',
+W20250805-16:55:34.735(-6)? (STDERR)       'content-length': '836',
+W20250805-16:55:34.735(-6)? (STDERR)       connection: 'keep-alive',
+W20250805-16:55:34.735(-6)? (STDERR)       'apigw-requestid': 'O2rMGjMZvHcEJ5A='
+W20250805-16:55:34.735(-6)? (STDERR)     },
+W20250805-16:55:34.735(-6)? (STDERR)     body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:34.735(-6)? (STDERR)     bodyUsed: true,
+W20250805-16:55:34.735(-6)? (STDERR)     ok: false,
+W20250805-16:55:34.735(-6)? (STDERR)     redirected: false,
+W20250805-16:55:34.735(-6)? (STDERR)     type: 'basic',
+W20250805-16:55:34.735(-6)? (STDERR)     url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:34.735(-6)? (STDERR)   },
+W20250805-16:55:34.735(-6)? (STDERR)   'data$': {
+W20250805-16:55:34.735(-6)? (STDERR)     detail: [ [Object], [Object], [Object], [Object] ],
+W20250805-16:55:34.735(-6)? (STDERR)     'request$': Request {
+W20250805-16:55:34.735(-6)? (STDERR)       method: 'POST',
+W20250805-16:55:34.735(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations',
+W20250805-16:55:34.735(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:34.735(-6)? (STDERR)         'Content-Type': 'application/json',
+W20250805-16:55:34.735(-6)? (STDERR)         Accept: 'application/json',
+W20250805-16:55:34.735(-6)? (STDERR)         cookie: '',
+W20250805-16:55:34.735(-6)? (STDERR)         'x-api-key': '761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6',
+W20250805-16:55:34.735(-6)? (STDERR)         'x-organization-id': 'orgn_LXbGwSmsTkgzh',
+W20250805-16:55:34.735(-6)? (STDERR)         'user-agent': 'speakeasy-sdk/typescript 0.8.1 2.670.1 1.0.0 @kintsugi-tax/tax-platform-sdk'
+W20250805-16:55:34.735(-6)? (STDERR)       },
+W20250805-16:55:34.735(-6)? (STDERR)       destination: '',
+W20250805-16:55:34.735(-6)? (STDERR)       referrer: 'about:client',
+W20250805-16:55:34.735(-6)? (STDERR)       referrerPolicy: '',
+W20250805-16:55:34.736(-6)? (STDERR)       mode: 'cors',
+W20250805-16:55:34.736(-6)? (STDERR)       credentials: 'same-origin',
+W20250805-16:55:34.736(-6)? (STDERR)       cache: 'default',
+W20250805-16:55:34.737(-6)? (STDERR)       redirect: 'follow',
+W20250805-16:55:34.737(-6)? (STDERR)       integrity: '',
+W20250805-16:55:34.738(-6)? (STDERR)       keepalive: false,
+W20250805-16:55:34.738(-6)? (STDERR)       isReloadNavigation: false,
+W20250805-16:55:34.738(-6)? (STDERR)       isHistoryNavigation: false,
+W20250805-16:55:34.738(-6)? (STDERR)       signal: AbortSignal { aborted: false }
+W20250805-16:55:34.738(-6)? (STDERR)     },
+W20250805-16:55:34.738(-6)? (STDERR)     'response$': Response {
+W20250805-16:55:34.738(-6)? (STDERR)       status: 422,
+W20250805-16:55:34.738(-6)? (STDERR)       statusText: 'Unprocessable Entity',
+W20250805-16:55:34.738(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:34.738(-6)? (STDERR)         date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.738(-6)? (STDERR)         'content-type': 'application/json',
+W20250805-16:55:34.738(-6)? (STDERR)         'content-length': '836',
+W20250805-16:55:34.738(-6)? (STDERR)         connection: 'keep-alive',
+W20250805-16:55:34.738(-6)? (STDERR)         'apigw-requestid': 'O2rMGjMZvHcEJ5A='
+W20250805-16:55:34.738(-6)? (STDERR)       },
+W20250805-16:55:34.738(-6)? (STDERR)       body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:34.738(-6)? (STDERR)       bodyUsed: true,
+W20250805-16:55:34.738(-6)? (STDERR)       ok: false,
+W20250805-16:55:34.738(-6)? (STDERR)       redirected: false,
+W20250805-16:55:34.738(-6)? (STDERR)       type: 'basic',
+W20250805-16:55:34.738(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:34.738(-6)? (STDERR)     },
+W20250805-16:55:34.738(-6)? (STDERR)     'body$': '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}'
+W20250805-16:55:34.738(-6)? (STDERR)   },
+W20250805-16:55:34.738(-6)? (STDERR)   detail: [
+W20250805-16:55:34.738(-6)? (STDERR)     {
+W20250805-16:55:34.738(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.738(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.738(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.738(-6)? (STDERR)       input: '',
+W20250805-16:55:34.738(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.738(-6)? (STDERR)     },
+W20250805-16:55:34.738(-6)? (STDERR)     {
+W20250805-16:55:34.738(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.738(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.738(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.738(-6)? (STDERR)       input: '',
+W20250805-16:55:34.738(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.738(-6)? (STDERR)     },
+W20250805-16:55:34.738(-6)? (STDERR)     {
+W20250805-16:55:34.738(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.738(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.738(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.738(-6)? (STDERR)       input: '',
+W20250805-16:55:34.738(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.738(-6)? (STDERR)     },
+W20250805-16:55:34.738(-6)? (STDERR)     {
+W20250805-16:55:34.738(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.738(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.738(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.738(-6)? (STDERR)       input: '',
+W20250805-16:55:34.738(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.739(-6)? (STDERR)     }
+W20250805-16:55:34.739(-6)? (STDERR)   ]
+W20250805-16:55:34.739(-6)? (STDERR) }
+W20250805-16:55:34.740(-6)? (STDERR) ❌ Error creating registration for HI: BackendSrcRegistrationsResponsesValidationErrorResponse: API error occurred: {"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}],"request$":{},"response$":{},"body$":"{\"detail\":[{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}}]}"}
+W20250805-16:55:34.740(-6)? (STDERR)     at Object.transform (packages/modules.js:4116:12)
+W20250805-16:55:34.740(-6)? (STDERR)     at ZodEffects._parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:3309:39)
+W20250805-16:55:34.740(-6)? (STDERR)     at ZodEffects._parseSync (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:106:29)
+W20250805-16:55:34.740(-6)? (STDERR)     at ZodEffects.safeParse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:135:29)
+W20250805-16:55:34.740(-6)? (STDERR)     at ZodEffects.parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:117:29)
+W20250805-16:55:34.741(-6)? (STDERR)     at safeParseResponse.request.request (packages/modules.js:1844:74)
+W20250805-16:55:34.741(-6)? (STDERR)     at safeParseResponse (packages/modules.js:1869:32)
+W20250805-16:55:34.741(-6)? (STDERR)     at matchFunc (packages/modules.js:1844:28)
+W20250805-16:55:34.741(-6)? (STDERR)     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+W20250805-16:55:34.741(-6)? (STDERR)     at $do (packages/modules.js:25476:22) {
+W20250805-16:55:34.741(-6)? (STDERR)   statusCode: 422,
+W20250805-16:55:34.741(-6)? (STDERR)   body: '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}',
+W20250805-16:55:34.741(-6)? (STDERR)   headers: Headers {
+W20250805-16:55:34.741(-6)? (STDERR)     date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.741(-6)? (STDERR)     'content-type': 'application/json',
+W20250805-16:55:34.741(-6)? (STDERR)     'content-length': '836',
+W20250805-16:55:34.741(-6)? (STDERR)     connection: 'keep-alive',
+W20250805-16:55:34.741(-6)? (STDERR)     'apigw-requestid': 'O2rMGjMZvHcEJ5A='
+W20250805-16:55:34.741(-6)? (STDERR)   },
+W20250805-16:55:34.741(-6)? (STDERR)   contentType: 'application/json',
+W20250805-16:55:34.741(-6)? (STDERR)   rawResponse: Response {
+W20250805-16:55:34.741(-6)? (STDERR)     status: 422,
+W20250805-16:55:34.741(-6)? (STDERR)     statusText: 'Unprocessable Entity',
+W20250805-16:55:34.741(-6)? (STDERR)     headers: Headers {
+W20250805-16:55:34.741(-6)? (STDERR)       date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.741(-6)? (STDERR)       'content-type': 'application/json',
+W20250805-16:55:34.741(-6)? (STDERR)       'content-length': '836',
+W20250805-16:55:34.741(-6)? (STDERR)       connection: 'keep-alive',
+W20250805-16:55:34.741(-6)? (STDERR)       'apigw-requestid': 'O2rMGjMZvHcEJ5A='
+W20250805-16:55:34.741(-6)? (STDERR)     },
+W20250805-16:55:34.741(-6)? (STDERR)     body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:34.741(-6)? (STDERR)     bodyUsed: true,
+W20250805-16:55:34.741(-6)? (STDERR)     ok: false,
+W20250805-16:55:34.741(-6)? (STDERR)     redirected: false,
+W20250805-16:55:34.741(-6)? (STDERR)     type: 'basic',
+W20250805-16:55:34.741(-6)? (STDERR)     url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:34.741(-6)? (STDERR)   },
+W20250805-16:55:34.741(-6)? (STDERR)   'data$': {
+W20250805-16:55:34.741(-6)? (STDERR)     detail: [ [Object], [Object], [Object], [Object] ],
+W20250805-16:55:34.741(-6)? (STDERR)     'request$': Request {
+W20250805-16:55:34.741(-6)? (STDERR)       method: 'POST',
+W20250805-16:55:34.741(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations',
+W20250805-16:55:34.741(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:34.741(-6)? (STDERR)         'Content-Type': 'application/json',
+W20250805-16:55:34.742(-6)? (STDERR)         Accept: 'application/json',
+W20250805-16:55:34.742(-6)? (STDERR)         cookie: '',
+W20250805-16:55:34.742(-6)? (STDERR)         'x-api-key': '761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6',
+W20250805-16:55:34.742(-6)? (STDERR)         'x-organization-id': 'orgn_LXbGwSmsTkgzh',
+W20250805-16:55:34.742(-6)? (STDERR)         'user-agent': 'speakeasy-sdk/typescript 0.8.1 2.670.1 1.0.0 @kintsugi-tax/tax-platform-sdk'
+W20250805-16:55:34.742(-6)? (STDERR)       },
+W20250805-16:55:34.742(-6)? (STDERR)       destination: '',
+W20250805-16:55:34.742(-6)? (STDERR)       referrer: 'about:client',
+W20250805-16:55:34.742(-6)? (STDERR)       referrerPolicy: '',
+W20250805-16:55:34.742(-6)? (STDERR)       mode: 'cors',
+W20250805-16:55:34.742(-6)? (STDERR)       credentials: 'same-origin',
+W20250805-16:55:34.742(-6)? (STDERR)       cache: 'default',
+W20250805-16:55:34.742(-6)? (STDERR)       redirect: 'follow',
+W20250805-16:55:34.743(-6)? (STDERR)       integrity: '',
+W20250805-16:55:34.743(-6)? (STDERR)       keepalive: false,
+W20250805-16:55:34.743(-6)? (STDERR)       isReloadNavigation: false,
+W20250805-16:55:34.743(-6)? (STDERR)       isHistoryNavigation: false,
+W20250805-16:55:34.743(-6)? (STDERR)       signal: AbortSignal { aborted: false }
+W20250805-16:55:34.743(-6)? (STDERR)     },
+W20250805-16:55:34.744(-6)? (STDERR)     'response$': Response {
+W20250805-16:55:34.744(-6)? (STDERR)       status: 422,
+W20250805-16:55:34.744(-6)? (STDERR)       statusText: 'Unprocessable Entity',
+W20250805-16:55:34.744(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:34.744(-6)? (STDERR)         date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.744(-6)? (STDERR)         'content-type': 'application/json',
+W20250805-16:55:34.744(-6)? (STDERR)         'content-length': '836',
+W20250805-16:55:34.744(-6)? (STDERR)         connection: 'keep-alive',
+W20250805-16:55:34.744(-6)? (STDERR)         'apigw-requestid': 'O2rMGjMZvHcEJ5A='
+W20250805-16:55:34.744(-6)? (STDERR)       },
+W20250805-16:55:34.744(-6)? (STDERR)       body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:34.744(-6)? (STDERR)       bodyUsed: true,
+W20250805-16:55:34.744(-6)? (STDERR)       ok: false,
+W20250805-16:55:34.744(-6)? (STDERR)       redirected: false,
+W20250805-16:55:34.744(-6)? (STDERR)       type: 'basic',
+W20250805-16:55:34.744(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:34.744(-6)? (STDERR)     },
+W20250805-16:55:34.744(-6)? (STDERR)     'body$': '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}'
+W20250805-16:55:34.744(-6)? (STDERR)   },
+W20250805-16:55:34.745(-6)? (STDERR)   detail: [
+W20250805-16:55:34.745(-6)? (STDERR)     {
+W20250805-16:55:34.745(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.745(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.745(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.745(-6)? (STDERR)       input: '',
+W20250805-16:55:34.745(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.745(-6)? (STDERR)     },
+W20250805-16:55:34.745(-6)? (STDERR)     {
+W20250805-16:55:34.745(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.745(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.745(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.745(-6)? (STDERR)       input: '',
+W20250805-16:55:34.745(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.745(-6)? (STDERR)     },
+W20250805-16:55:34.745(-6)? (STDERR)     {
+W20250805-16:55:34.745(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.745(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.745(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.745(-6)? (STDERR)       input: '',
+W20250805-16:55:34.745(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.745(-6)? (STDERR)     },
+W20250805-16:55:34.745(-6)? (STDERR)     {
+W20250805-16:55:34.745(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.745(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.745(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.745(-6)? (STDERR)       input: '',
+W20250805-16:55:34.745(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.745(-6)? (STDERR)     }
+W20250805-16:55:34.746(-6)? (STDERR)   ]
+W20250805-16:55:34.746(-6)? (STDERR) }
+I20250805-16:55:34.747(-6)? 📤 Registration API Request for IL: {
+I20250805-16:55:34.747(-6)?   "registrationImportType": "REGULAR",
+I20250805-16:55:34.747(-6)?   "registrationDate": "2014-03-01",
+I20250805-16:55:34.747(-6)?   "registrationEmail": "james.lopez@gmail.com",
+I20250805-16:55:34.747(-6)?   "registrationKey": "",
+I20250805-16:55:34.747(-6)?   "deregistrationKey": "",
+I20250805-16:55:34.747(-6)?   "registrationRequested": "",
+I20250805-16:55:34.747(-6)?   "registrationCompleted": "",
+I20250805-16:55:34.747(-6)?   "deregistrationRequested": "",
+I20250805-16:55:34.747(-6)?   "deregistrationCompleted": "",
+I20250805-16:55:34.747(-6)?   "autoRegistered": false,
+I20250805-16:55:34.747(-6)?   "registrationsRegime": "STANDARD",
+I20250805-16:55:34.747(-6)?   "changeRegimeStatus": "REQUESTED",
+I20250805-16:55:34.747(-6)?   "countryCode": "US",
+I20250805-16:55:34.747(-6)?   "stateCode": "IL",
+I20250805-16:55:34.747(-6)?   "stateName": "Illinois",
+I20250805-16:55:34.747(-6)?   "filingFrequency": "MONTHLY",
+I20250805-16:55:34.747(-6)?   "filingDays": 15,
+I20250805-16:55:34.747(-6)?   "username": "test7_horizon_technology_partners-il",
+I20250805-16:55:34.747(-6)?   "comment": "",
+I20250805-16:55:34.747(-6)?   "createFilingsFrom": "2025-08-01",
+I20250805-16:55:34.747(-6)?   "initialSync": false,
+I20250805-16:55:34.747(-6)?   "amountFees": 0,
+I20250805-16:55:34.747(-6)?   "vda": false,
+I20250805-16:55:34.747(-6)?   "imported": false,
+I20250805-16:55:34.747(-6)?   "salesTaxId": "ST-nfam3-4cza9",
+I20250805-16:55:34.747(-6)?   "sstImport": false,
+I20250805-16:55:34.747(-6)?   "passwordPlainText": "secret",
+I20250805-16:55:34.747(-6)?   "passwordMetadataPlainText": "secret-meta"
+I20250805-16:55:34.747(-6)? }
+W20250805-16:55:34.889(-6)? (STDERR) ❌ Registration API call failed for IL: BackendSrcRegistrationsResponsesValidationErrorResponse: API error occurred: {"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}],"request$":{},"response$":{},"body$":"{\"detail\":[{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}}]}"}
+W20250805-16:55:34.889(-6)? (STDERR)     at Object.transform (packages/modules.js:4116:12)
+W20250805-16:55:34.889(-6)? (STDERR)     at ZodEffects._parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:3309:39)
+W20250805-16:55:34.889(-6)? (STDERR)     at ZodEffects._parseSync (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:106:29)
+W20250805-16:55:34.889(-6)? (STDERR)     at ZodEffects.safeParse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:135:29)
+W20250805-16:55:34.890(-6)? (STDERR)     at ZodEffects.parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:117:29)
+W20250805-16:55:34.890(-6)? (STDERR)     at safeParseResponse.request.request (packages/modules.js:1844:74)
+W20250805-16:55:34.890(-6)? (STDERR)     at safeParseResponse (packages/modules.js:1869:32)
+W20250805-16:55:34.890(-6)? (STDERR)     at matchFunc (packages/modules.js:1844:28)
+W20250805-16:55:34.890(-6)? (STDERR)     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+W20250805-16:55:34.890(-6)? (STDERR)     at $do (packages/modules.js:25476:22) {
+W20250805-16:55:34.890(-6)? (STDERR)   statusCode: 422,
+W20250805-16:55:34.890(-6)? (STDERR)   body: '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}',
+W20250805-16:55:34.890(-6)? (STDERR)   headers: Headers {
+W20250805-16:55:34.890(-6)? (STDERR)     date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.890(-6)? (STDERR)     'content-type': 'application/json',
+W20250805-16:55:34.890(-6)? (STDERR)     'content-length': '836',
+W20250805-16:55:34.890(-6)? (STDERR)     connection: 'keep-alive',
+W20250805-16:55:34.890(-6)? (STDERR)     'apigw-requestid': 'O2rMIj07vHcEJWQ='
+W20250805-16:55:34.890(-6)? (STDERR)   },
+W20250805-16:55:34.890(-6)? (STDERR)   contentType: 'application/json',
+W20250805-16:55:34.890(-6)? (STDERR)   rawResponse: Response {
+W20250805-16:55:34.890(-6)? (STDERR)     status: 422,
+W20250805-16:55:34.890(-6)? (STDERR)     statusText: 'Unprocessable Entity',
+W20250805-16:55:34.890(-6)? (STDERR)     headers: Headers {
+W20250805-16:55:34.890(-6)? (STDERR)       date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.890(-6)? (STDERR)       'content-type': 'application/json',
+W20250805-16:55:34.890(-6)? (STDERR)       'content-length': '836',
+W20250805-16:55:34.890(-6)? (STDERR)       connection: 'keep-alive',
+W20250805-16:55:34.890(-6)? (STDERR)       'apigw-requestid': 'O2rMIj07vHcEJWQ='
+W20250805-16:55:34.890(-6)? (STDERR)     },
+W20250805-16:55:34.890(-6)? (STDERR)     body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:34.890(-6)? (STDERR)     bodyUsed: true,
+W20250805-16:55:34.890(-6)? (STDERR)     ok: false,
+W20250805-16:55:34.893(-6)? (STDERR)     redirected: false,
+W20250805-16:55:34.893(-6)? (STDERR)     type: 'basic',
+W20250805-16:55:34.894(-6)? (STDERR)     url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:34.894(-6)? (STDERR)   },
+W20250805-16:55:34.894(-6)? (STDERR)   'data$': {
+W20250805-16:55:34.894(-6)? (STDERR)     detail: [ [Object], [Object], [Object], [Object] ],
+W20250805-16:55:34.894(-6)? (STDERR)     'request$': Request {
+W20250805-16:55:34.894(-6)? (STDERR)       method: 'POST',
+W20250805-16:55:34.894(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations',
+W20250805-16:55:34.894(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:34.894(-6)? (STDERR)         'Content-Type': 'application/json',
+W20250805-16:55:34.894(-6)? (STDERR)         Accept: 'application/json',
+W20250805-16:55:34.894(-6)? (STDERR)         cookie: '',
+W20250805-16:55:34.894(-6)? (STDERR)         'x-api-key': '761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6',
+W20250805-16:55:34.894(-6)? (STDERR)         'x-organization-id': 'orgn_LXbGwSmsTkgzh',
+W20250805-16:55:34.894(-6)? (STDERR)         'user-agent': 'speakeasy-sdk/typescript 0.8.1 2.670.1 1.0.0 @kintsugi-tax/tax-platform-sdk'
+W20250805-16:55:34.894(-6)? (STDERR)       },
+W20250805-16:55:34.894(-6)? (STDERR)       destination: '',
+W20250805-16:55:34.894(-6)? (STDERR)       referrer: 'about:client',
+W20250805-16:55:34.897(-6)? (STDERR)       referrerPolicy: '',
+W20250805-16:55:34.897(-6)? (STDERR)       mode: 'cors',
+W20250805-16:55:34.897(-6)? (STDERR)       credentials: 'same-origin',
+W20250805-16:55:34.897(-6)? (STDERR)       cache: 'default',
+W20250805-16:55:34.897(-6)? (STDERR)       redirect: 'follow',
+W20250805-16:55:34.897(-6)? (STDERR)       integrity: '',
+W20250805-16:55:34.897(-6)? (STDERR)       keepalive: false,
+W20250805-16:55:34.898(-6)? (STDERR)       isReloadNavigation: false,
+W20250805-16:55:34.898(-6)? (STDERR)       isHistoryNavigation: false,
+W20250805-16:55:34.898(-6)? (STDERR)       signal: AbortSignal { aborted: false }
+W20250805-16:55:34.898(-6)? (STDERR)     },
+W20250805-16:55:34.898(-6)? (STDERR)     'response$': Response {
+W20250805-16:55:34.898(-6)? (STDERR)       status: 422,
+W20250805-16:55:34.898(-6)? (STDERR)       statusText: 'Unprocessable Entity',
+W20250805-16:55:34.898(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:34.898(-6)? (STDERR)         date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.899(-6)? (STDERR)         'content-type': 'application/json',
+W20250805-16:55:34.899(-6)? (STDERR)         'content-length': '836',
+W20250805-16:55:34.899(-6)? (STDERR)         connection: 'keep-alive',
+W20250805-16:55:34.899(-6)? (STDERR)         'apigw-requestid': 'O2rMIj07vHcEJWQ='
+W20250805-16:55:34.899(-6)? (STDERR)       },
+W20250805-16:55:34.899(-6)? (STDERR)       body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:34.899(-6)? (STDERR)       bodyUsed: true,
+W20250805-16:55:34.899(-6)? (STDERR)       ok: false,
+W20250805-16:55:34.899(-6)? (STDERR)       redirected: false,
+W20250805-16:55:34.899(-6)? (STDERR)       type: 'basic',
+W20250805-16:55:34.899(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:34.901(-6)? (STDERR)     },
+W20250805-16:55:34.901(-6)? (STDERR)     'body$': '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}'
+W20250805-16:55:34.902(-6)? (STDERR)   },
+W20250805-16:55:34.902(-6)? (STDERR)   detail: [
+W20250805-16:55:34.902(-6)? (STDERR)     {
+W20250805-16:55:34.902(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.902(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.902(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.902(-6)? (STDERR)       input: '',
+W20250805-16:55:34.902(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.902(-6)? (STDERR)     },
+W20250805-16:55:34.902(-6)? (STDERR)     {
+W20250805-16:55:34.902(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.902(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.906(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.906(-6)? (STDERR)       input: '',
+W20250805-16:55:34.906(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.906(-6)? (STDERR)     },
+W20250805-16:55:34.906(-6)? (STDERR)     {
+W20250805-16:55:34.906(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.906(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.906(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.906(-6)? (STDERR)       input: '',
+W20250805-16:55:34.906(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.906(-6)? (STDERR)     },
+W20250805-16:55:34.906(-6)? (STDERR)     {
+W20250805-16:55:34.906(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.907(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.907(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.907(-6)? (STDERR)       input: '',
+W20250805-16:55:34.907(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.907(-6)? (STDERR)     }
+W20250805-16:55:34.907(-6)? (STDERR)   ]
+W20250805-16:55:34.907(-6)? (STDERR) }
+W20250805-16:55:34.907(-6)? (STDERR) ❌ Error creating registration for IL: BackendSrcRegistrationsResponsesValidationErrorResponse: API error occurred: {"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}],"request$":{},"response$":{},"body$":"{\"detail\":[{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}}]}"}
+W20250805-16:55:34.907(-6)? (STDERR)     at Object.transform (packages/modules.js:4116:12)
+W20250805-16:55:34.907(-6)? (STDERR)     at ZodEffects._parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:3309:39)
+W20250805-16:55:34.907(-6)? (STDERR)     at ZodEffects._parseSync (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:106:29)
+W20250805-16:55:34.907(-6)? (STDERR)     at ZodEffects.safeParse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:135:29)
+W20250805-16:55:34.907(-6)? (STDERR)     at ZodEffects.parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:117:29)
+W20250805-16:55:34.907(-6)? (STDERR)     at safeParseResponse.request.request (packages/modules.js:1844:74)
+W20250805-16:55:34.907(-6)? (STDERR)     at safeParseResponse (packages/modules.js:1869:32)
+W20250805-16:55:34.908(-6)? (STDERR)     at matchFunc (packages/modules.js:1844:28)
+W20250805-16:55:34.908(-6)? (STDERR)     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+W20250805-16:55:34.908(-6)? (STDERR)     at $do (packages/modules.js:25476:22) {
+W20250805-16:55:34.908(-6)? (STDERR)   statusCode: 422,
+W20250805-16:55:34.908(-6)? (STDERR)   body: '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}',
+W20250805-16:55:34.908(-6)? (STDERR)   headers: Headers {
+W20250805-16:55:34.908(-6)? (STDERR)     date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.908(-6)? (STDERR)     'content-type': 'application/json',
+W20250805-16:55:34.908(-6)? (STDERR)     'content-length': '836',
+W20250805-16:55:34.908(-6)? (STDERR)     connection: 'keep-alive',
+W20250805-16:55:34.908(-6)? (STDERR)     'apigw-requestid': 'O2rMIj07vHcEJWQ='
+W20250805-16:55:34.908(-6)? (STDERR)   },
+W20250805-16:55:34.908(-6)? (STDERR)   contentType: 'application/json',
+W20250805-16:55:34.908(-6)? (STDERR)   rawResponse: Response {
+W20250805-16:55:34.908(-6)? (STDERR)     status: 422,
+W20250805-16:55:34.908(-6)? (STDERR)     statusText: 'Unprocessable Entity',
+W20250805-16:55:34.908(-6)? (STDERR)     headers: Headers {
+W20250805-16:55:34.908(-6)? (STDERR)       date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.908(-6)? (STDERR)       'content-type': 'application/json',
+W20250805-16:55:34.908(-6)? (STDERR)       'content-length': '836',
+W20250805-16:55:34.908(-6)? (STDERR)       connection: 'keep-alive',
+W20250805-16:55:34.908(-6)? (STDERR)       'apigw-requestid': 'O2rMIj07vHcEJWQ='
+W20250805-16:55:34.908(-6)? (STDERR)     },
+W20250805-16:55:34.908(-6)? (STDERR)     body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:34.908(-6)? (STDERR)     bodyUsed: true,
+W20250805-16:55:34.908(-6)? (STDERR)     ok: false,
+W20250805-16:55:34.908(-6)? (STDERR)     redirected: false,
+W20250805-16:55:34.908(-6)? (STDERR)     type: 'basic',
+W20250805-16:55:34.908(-6)? (STDERR)     url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:34.910(-6)? (STDERR)   },
+W20250805-16:55:34.910(-6)? (STDERR)   'data$': {
+W20250805-16:55:34.910(-6)? (STDERR)     detail: [ [Object], [Object], [Object], [Object] ],
+W20250805-16:55:34.910(-6)? (STDERR)     'request$': Request {
+W20250805-16:55:34.910(-6)? (STDERR)       method: 'POST',
+W20250805-16:55:34.910(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations',
+W20250805-16:55:34.910(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:34.910(-6)? (STDERR)         'Content-Type': 'application/json',
+W20250805-16:55:34.910(-6)? (STDERR)         Accept: 'application/json',
+W20250805-16:55:34.910(-6)? (STDERR)         cookie: '',
+W20250805-16:55:34.910(-6)? (STDERR)         'x-api-key': '761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6',
+W20250805-16:55:34.910(-6)? (STDERR)         'x-organization-id': 'orgn_LXbGwSmsTkgzh',
+W20250805-16:55:34.910(-6)? (STDERR)         'user-agent': 'speakeasy-sdk/typescript 0.8.1 2.670.1 1.0.0 @kintsugi-tax/tax-platform-sdk'
+W20250805-16:55:34.910(-6)? (STDERR)       },
+W20250805-16:55:34.910(-6)? (STDERR)       destination: '',
+W20250805-16:55:34.910(-6)? (STDERR)       referrer: 'about:client',
+W20250805-16:55:34.910(-6)? (STDERR)       referrerPolicy: '',
+W20250805-16:55:34.910(-6)? (STDERR)       mode: 'cors',
+W20250805-16:55:34.910(-6)? (STDERR)       credentials: 'same-origin',
+W20250805-16:55:34.911(-6)? (STDERR)       cache: 'default',
+W20250805-16:55:34.911(-6)? (STDERR)       redirect: 'follow',
+W20250805-16:55:34.911(-6)? (STDERR)       integrity: '',
+W20250805-16:55:34.911(-6)? (STDERR)       keepalive: false,
+W20250805-16:55:34.911(-6)? (STDERR)       isReloadNavigation: false,
+W20250805-16:55:34.911(-6)? (STDERR)       isHistoryNavigation: false,
+W20250805-16:55:34.911(-6)? (STDERR)       signal: AbortSignal { aborted: false }
+W20250805-16:55:34.911(-6)? (STDERR)     },
+W20250805-16:55:34.911(-6)? (STDERR)     'response$': Response {
+W20250805-16:55:34.911(-6)? (STDERR)       status: 422,
+W20250805-16:55:34.911(-6)? (STDERR)       statusText: 'Unprocessable Entity',
+W20250805-16:55:34.911(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:34.911(-6)? (STDERR)         date: 'Tue, 05 Aug 2025 22:55:34 GMT',
+W20250805-16:55:34.911(-6)? (STDERR)         'content-type': 'application/json',
+W20250805-16:55:34.911(-6)? (STDERR)         'content-length': '836',
+W20250805-16:55:34.911(-6)? (STDERR)         connection: 'keep-alive',
+W20250805-16:55:34.911(-6)? (STDERR)         'apigw-requestid': 'O2rMIj07vHcEJWQ='
+W20250805-16:55:34.911(-6)? (STDERR)       },
+W20250805-16:55:34.911(-6)? (STDERR)       body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:34.911(-6)? (STDERR)       bodyUsed: true,
+W20250805-16:55:34.911(-6)? (STDERR)       ok: false,
+W20250805-16:55:34.911(-6)? (STDERR)       redirected: false,
+W20250805-16:55:34.911(-6)? (STDERR)       type: 'basic',
+W20250805-16:55:34.911(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:34.911(-6)? (STDERR)     },
+W20250805-16:55:34.911(-6)? (STDERR)     'body$': '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}'
+W20250805-16:55:34.911(-6)? (STDERR)   },
+W20250805-16:55:34.911(-6)? (STDERR)   detail: [
+W20250805-16:55:34.911(-6)? (STDERR)     {
+W20250805-16:55:34.912(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.912(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.912(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.912(-6)? (STDERR)       input: '',
+W20250805-16:55:34.912(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.912(-6)? (STDERR)     },
+W20250805-16:55:34.912(-6)? (STDERR)     {
+W20250805-16:55:34.912(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.912(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.912(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.913(-6)? (STDERR)       input: '',
+W20250805-16:55:34.913(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.913(-6)? (STDERR)     },
+W20250805-16:55:34.913(-6)? (STDERR)     {
+W20250805-16:55:34.913(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.913(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.914(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.914(-6)? (STDERR)       input: '',
+W20250805-16:55:34.914(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.914(-6)? (STDERR)     },
+W20250805-16:55:34.914(-6)? (STDERR)     {
+W20250805-16:55:34.914(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:34.914(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:34.914(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:34.914(-6)? (STDERR)       input: '',
+W20250805-16:55:34.914(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:34.914(-6)? (STDERR)     }
+W20250805-16:55:34.914(-6)? (STDERR)   ]
+W20250805-16:55:34.914(-6)? (STDERR) }
+I20250805-16:55:34.914(-6)? 📤 Registration API Request for MI: {
+I20250805-16:55:34.915(-6)?   "registrationImportType": "REGULAR",
+I20250805-16:55:34.915(-6)?   "registrationDate": "2017-07-01",
+I20250805-16:55:34.915(-6)?   "registrationEmail": "james.lopez@gmail.com",
+I20250805-16:55:34.915(-6)?   "registrationKey": "",
+I20250805-16:55:34.915(-6)?   "deregistrationKey": "",
+I20250805-16:55:34.915(-6)?   "registrationRequested": "",
+I20250805-16:55:34.915(-6)?   "registrationCompleted": "",
+I20250805-16:55:34.915(-6)?   "deregistrationRequested": "",
+I20250805-16:55:34.915(-6)?   "deregistrationCompleted": "",
+I20250805-16:55:34.915(-6)?   "autoRegistered": false,
+I20250805-16:55:34.915(-6)?   "registrationsRegime": "STANDARD",
+I20250805-16:55:34.915(-6)?   "changeRegimeStatus": "REQUESTED",
+I20250805-16:55:34.915(-6)?   "countryCode": "US",
+I20250805-16:55:34.915(-6)?   "stateCode": "MI",
+I20250805-16:55:34.915(-6)?   "stateName": "Michigan",
+I20250805-16:55:34.915(-6)?   "filingFrequency": "MONTHLY",
+I20250805-16:55:34.915(-6)?   "filingDays": 15,
+I20250805-16:55:34.915(-6)?   "username": "test7_horizon_technology_partners-mi",
+I20250805-16:55:34.915(-6)?   "comment": "",
+I20250805-16:55:34.915(-6)?   "createFilingsFrom": "2025-08-01",
+I20250805-16:55:34.915(-6)?   "initialSync": false,
+I20250805-16:55:34.915(-6)?   "amountFees": 0,
+I20250805-16:55:34.915(-6)?   "vda": false,
+I20250805-16:55:34.915(-6)?   "imported": false,
+I20250805-16:55:34.915(-6)?   "salesTaxId": "ST-80-b8n",
+I20250805-16:55:34.915(-6)?   "sstImport": false,
+I20250805-16:55:34.915(-6)?   "passwordPlainText": "secret",
+I20250805-16:55:34.915(-6)?   "passwordMetadataPlainText": "secret-meta"
+I20250805-16:55:34.915(-6)? }
+W20250805-16:55:35.072(-6)? (STDERR) ❌ Registration API call failed for MI: BackendSrcRegistrationsResponsesValidationErrorResponse: API error occurred: {"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}],"request$":{},"response$":{},"body$":"{\"detail\":[{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}}]}"}
+W20250805-16:55:35.072(-6)? (STDERR)     at Object.transform (packages/modules.js:4116:12)
+W20250805-16:55:35.072(-6)? (STDERR)     at ZodEffects._parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:3309:39)
+W20250805-16:55:35.072(-6)? (STDERR)     at ZodEffects._parseSync (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:106:29)
+W20250805-16:55:35.072(-6)? (STDERR)     at ZodEffects.safeParse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:135:29)
+W20250805-16:55:35.072(-6)? (STDERR)     at ZodEffects.parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:117:29)
+W20250805-16:55:35.072(-6)? (STDERR)     at safeParseResponse.request.request (packages/modules.js:1844:74)
+W20250805-16:55:35.072(-6)? (STDERR)     at safeParseResponse (packages/modules.js:1869:32)
+W20250805-16:55:35.072(-6)? (STDERR)     at matchFunc (packages/modules.js:1844:28)
+W20250805-16:55:35.072(-6)? (STDERR)     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+W20250805-16:55:35.072(-6)? (STDERR)     at $do (packages/modules.js:25476:22) {
+W20250805-16:55:35.072(-6)? (STDERR)   statusCode: 422,
+W20250805-16:55:35.072(-6)? (STDERR)   body: '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}',
+W20250805-16:55:35.073(-6)? (STDERR)   headers: Headers {
+W20250805-16:55:35.073(-6)? (STDERR)     date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.074(-6)? (STDERR)     'content-type': 'application/json',
+W20250805-16:55:35.074(-6)? (STDERR)     'content-length': '836',
+W20250805-16:55:35.074(-6)? (STDERR)     connection: 'keep-alive',
+W20250805-16:55:35.074(-6)? (STDERR)     'apigw-requestid': 'O2rMJjhzvHcEJfw='
+W20250805-16:55:35.074(-6)? (STDERR)   },
+W20250805-16:55:35.074(-6)? (STDERR)   contentType: 'application/json',
+W20250805-16:55:35.074(-6)? (STDERR)   rawResponse: Response {
+W20250805-16:55:35.074(-6)? (STDERR)     status: 422,
+W20250805-16:55:35.074(-6)? (STDERR)     statusText: 'Unprocessable Entity',
+W20250805-16:55:35.074(-6)? (STDERR)     headers: Headers {
+W20250805-16:55:35.074(-6)? (STDERR)       date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.074(-6)? (STDERR)       'content-type': 'application/json',
+W20250805-16:55:35.074(-6)? (STDERR)       'content-length': '836',
+W20250805-16:55:35.074(-6)? (STDERR)       connection: 'keep-alive',
+W20250805-16:55:35.074(-6)? (STDERR)       'apigw-requestid': 'O2rMJjhzvHcEJfw='
+W20250805-16:55:35.074(-6)? (STDERR)     },
+W20250805-16:55:35.074(-6)? (STDERR)     body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:35.074(-6)? (STDERR)     bodyUsed: true,
+W20250805-16:55:35.074(-6)? (STDERR)     ok: false,
+W20250805-16:55:35.074(-6)? (STDERR)     redirected: false,
+W20250805-16:55:35.075(-6)? (STDERR)     type: 'basic',
+W20250805-16:55:35.075(-6)? (STDERR)     url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:35.075(-6)? (STDERR)   },
+W20250805-16:55:35.075(-6)? (STDERR)   'data$': {
+W20250805-16:55:35.075(-6)? (STDERR)     detail: [ [Object], [Object], [Object], [Object] ],
+W20250805-16:55:35.075(-6)? (STDERR)     'request$': Request {
+W20250805-16:55:35.075(-6)? (STDERR)       method: 'POST',
+W20250805-16:55:35.075(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations',
+W20250805-16:55:35.075(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:35.075(-6)? (STDERR)         'Content-Type': 'application/json',
+W20250805-16:55:35.075(-6)? (STDERR)         Accept: 'application/json',
+W20250805-16:55:35.075(-6)? (STDERR)         cookie: '',
+W20250805-16:55:35.075(-6)? (STDERR)         'x-api-key': '761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6',
+W20250805-16:55:35.075(-6)? (STDERR)         'x-organization-id': 'orgn_LXbGwSmsTkgzh',
+W20250805-16:55:35.075(-6)? (STDERR)         'user-agent': 'speakeasy-sdk/typescript 0.8.1 2.670.1 1.0.0 @kintsugi-tax/tax-platform-sdk'
+W20250805-16:55:35.075(-6)? (STDERR)       },
+W20250805-16:55:35.075(-6)? (STDERR)       destination: '',
+W20250805-16:55:35.075(-6)? (STDERR)       referrer: 'about:client',
+W20250805-16:55:35.075(-6)? (STDERR)       referrerPolicy: '',
+W20250805-16:55:35.075(-6)? (STDERR)       mode: 'cors',
+W20250805-16:55:35.075(-6)? (STDERR)       credentials: 'same-origin',
+W20250805-16:55:35.075(-6)? (STDERR)       cache: 'default',
+W20250805-16:55:35.075(-6)? (STDERR)       redirect: 'follow',
+W20250805-16:55:35.075(-6)? (STDERR)       integrity: '',
+W20250805-16:55:35.075(-6)? (STDERR)       keepalive: false,
+W20250805-16:55:35.075(-6)? (STDERR)       isReloadNavigation: false,
+W20250805-16:55:35.075(-6)? (STDERR)       isHistoryNavigation: false,
+W20250805-16:55:35.075(-6)? (STDERR)       signal: AbortSignal { aborted: false }
+W20250805-16:55:35.075(-6)? (STDERR)     },
+W20250805-16:55:35.075(-6)? (STDERR)     'response$': Response {
+W20250805-16:55:35.075(-6)? (STDERR)       status: 422,
+W20250805-16:55:35.075(-6)? (STDERR)       statusText: 'Unprocessable Entity',
+W20250805-16:55:35.075(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:35.075(-6)? (STDERR)         date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.075(-6)? (STDERR)         'content-type': 'application/json',
+W20250805-16:55:35.075(-6)? (STDERR)         'content-length': '836',
+W20250805-16:55:35.075(-6)? (STDERR)         connection: 'keep-alive',
+W20250805-16:55:35.075(-6)? (STDERR)         'apigw-requestid': 'O2rMJjhzvHcEJfw='
+W20250805-16:55:35.075(-6)? (STDERR)       },
+W20250805-16:55:35.076(-6)? (STDERR)       body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:35.076(-6)? (STDERR)       bodyUsed: true,
+W20250805-16:55:35.076(-6)? (STDERR)       ok: false,
+W20250805-16:55:35.076(-6)? (STDERR)       redirected: false,
+W20250805-16:55:35.076(-6)? (STDERR)       type: 'basic',
+W20250805-16:55:35.076(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:35.076(-6)? (STDERR)     },
+W20250805-16:55:35.076(-6)? (STDERR)     'body$': '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}'
+W20250805-16:55:35.076(-6)? (STDERR)   },
+W20250805-16:55:35.076(-6)? (STDERR)   detail: [
+W20250805-16:55:35.076(-6)? (STDERR)     {
+W20250805-16:55:35.076(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.076(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.076(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.076(-6)? (STDERR)       input: '',
+W20250805-16:55:35.076(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.076(-6)? (STDERR)     },
+W20250805-16:55:35.076(-6)? (STDERR)     {
+W20250805-16:55:35.076(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.076(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.076(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.076(-6)? (STDERR)       input: '',
+W20250805-16:55:35.077(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.077(-6)? (STDERR)     },
+W20250805-16:55:35.077(-6)? (STDERR)     {
+W20250805-16:55:35.077(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.077(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.077(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.077(-6)? (STDERR)       input: '',
+W20250805-16:55:35.077(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.077(-6)? (STDERR)     },
+W20250805-16:55:35.077(-6)? (STDERR)     {
+W20250805-16:55:35.077(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.077(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.077(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.077(-6)? (STDERR)       input: '',
+W20250805-16:55:35.077(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.077(-6)? (STDERR)     }
+W20250805-16:55:35.077(-6)? (STDERR)   ]
+W20250805-16:55:35.077(-6)? (STDERR) }
+W20250805-16:55:35.077(-6)? (STDERR) ❌ Error creating registration for MI: BackendSrcRegistrationsResponsesValidationErrorResponse: API error occurred: {"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}],"request$":{},"response$":{},"body$":"{\"detail\":[{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}}]}"}
+W20250805-16:55:35.077(-6)? (STDERR)     at Object.transform (packages/modules.js:4116:12)
+W20250805-16:55:35.078(-6)? (STDERR)     at ZodEffects._parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:3309:39)
+W20250805-16:55:35.078(-6)? (STDERR)     at ZodEffects._parseSync (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:106:29)
+W20250805-16:55:35.078(-6)? (STDERR)     at ZodEffects.safeParse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:135:29)
+W20250805-16:55:35.078(-6)? (STDERR)     at ZodEffects.parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:117:29)
+W20250805-16:55:35.078(-6)? (STDERR)     at safeParseResponse.request.request (packages/modules.js:1844:74)
+W20250805-16:55:35.078(-6)? (STDERR)     at safeParseResponse (packages/modules.js:1869:32)
+W20250805-16:55:35.078(-6)? (STDERR)     at matchFunc (packages/modules.js:1844:28)
+W20250805-16:55:35.078(-6)? (STDERR)     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+W20250805-16:55:35.078(-6)? (STDERR)     at $do (packages/modules.js:25476:22) {
+W20250805-16:55:35.078(-6)? (STDERR)   statusCode: 422,
+W20250805-16:55:35.078(-6)? (STDERR)   body: '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}',
+W20250805-16:55:35.078(-6)? (STDERR)   headers: Headers {
+W20250805-16:55:35.078(-6)? (STDERR)     date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.078(-6)? (STDERR)     'content-type': 'application/json',
+W20250805-16:55:35.078(-6)? (STDERR)     'content-length': '836',
+W20250805-16:55:35.078(-6)? (STDERR)     connection: 'keep-alive',
+W20250805-16:55:35.078(-6)? (STDERR)     'apigw-requestid': 'O2rMJjhzvHcEJfw='
+W20250805-16:55:35.078(-6)? (STDERR)   },
+W20250805-16:55:35.078(-6)? (STDERR)   contentType: 'application/json',
+W20250805-16:55:35.078(-6)? (STDERR)   rawResponse: Response {
+W20250805-16:55:35.078(-6)? (STDERR)     status: 422,
+W20250805-16:55:35.078(-6)? (STDERR)     statusText: 'Unprocessable Entity',
+W20250805-16:55:35.078(-6)? (STDERR)     headers: Headers {
+W20250805-16:55:35.078(-6)? (STDERR)       date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.078(-6)? (STDERR)       'content-type': 'application/json',
+W20250805-16:55:35.078(-6)? (STDERR)       'content-length': '836',
+W20250805-16:55:35.078(-6)? (STDERR)       connection: 'keep-alive',
+W20250805-16:55:35.078(-6)? (STDERR)       'apigw-requestid': 'O2rMJjhzvHcEJfw='
+W20250805-16:55:35.078(-6)? (STDERR)     },
+W20250805-16:55:35.078(-6)? (STDERR)     body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:35.078(-6)? (STDERR)     bodyUsed: true,
+W20250805-16:55:35.078(-6)? (STDERR)     ok: false,
+W20250805-16:55:35.079(-6)? (STDERR)     redirected: false,
+W20250805-16:55:35.079(-6)? (STDERR)     type: 'basic',
+W20250805-16:55:35.079(-6)? (STDERR)     url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:35.079(-6)? (STDERR)   },
+W20250805-16:55:35.079(-6)? (STDERR)   'data$': {
+W20250805-16:55:35.079(-6)? (STDERR)     detail: [ [Object], [Object], [Object], [Object] ],
+W20250805-16:55:35.079(-6)? (STDERR)     'request$': Request {
+W20250805-16:55:35.079(-6)? (STDERR)       method: 'POST',
+W20250805-16:55:35.079(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations',
+W20250805-16:55:35.079(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:35.079(-6)? (STDERR)         'Content-Type': 'application/json',
+W20250805-16:55:35.079(-6)? (STDERR)         Accept: 'application/json',
+W20250805-16:55:35.079(-6)? (STDERR)         cookie: '',
+W20250805-16:55:35.079(-6)? (STDERR)         'x-api-key': '761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6',
+W20250805-16:55:35.079(-6)? (STDERR)         'x-organization-id': 'orgn_LXbGwSmsTkgzh',
+W20250805-16:55:35.079(-6)? (STDERR)         'user-agent': 'speakeasy-sdk/typescript 0.8.1 2.670.1 1.0.0 @kintsugi-tax/tax-platform-sdk'
+W20250805-16:55:35.079(-6)? (STDERR)       },
+W20250805-16:55:35.079(-6)? (STDERR)       destination: '',
+W20250805-16:55:35.079(-6)? (STDERR)       referrer: 'about:client',
+W20250805-16:55:35.079(-6)? (STDERR)       referrerPolicy: '',
+W20250805-16:55:35.079(-6)? (STDERR)       mode: 'cors',
+W20250805-16:55:35.079(-6)? (STDERR)       credentials: 'same-origin',
+W20250805-16:55:35.079(-6)? (STDERR)       cache: 'default',
+W20250805-16:55:35.079(-6)? (STDERR)       redirect: 'follow',
+W20250805-16:55:35.079(-6)? (STDERR)       integrity: '',
+W20250805-16:55:35.079(-6)? (STDERR)       keepalive: false,
+W20250805-16:55:35.079(-6)? (STDERR)       isReloadNavigation: false,
+W20250805-16:55:35.079(-6)? (STDERR)       isHistoryNavigation: false,
+W20250805-16:55:35.079(-6)? (STDERR)       signal: AbortSignal { aborted: false }
+W20250805-16:55:35.079(-6)? (STDERR)     },
+W20250805-16:55:35.079(-6)? (STDERR)     'response$': Response {
+W20250805-16:55:35.079(-6)? (STDERR)       status: 422,
+W20250805-16:55:35.079(-6)? (STDERR)       statusText: 'Unprocessable Entity',
+W20250805-16:55:35.079(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:35.079(-6)? (STDERR)         date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.079(-6)? (STDERR)         'content-type': 'application/json',
+W20250805-16:55:35.079(-6)? (STDERR)         'content-length': '836',
+W20250805-16:55:35.079(-6)? (STDERR)         connection: 'keep-alive',
+W20250805-16:55:35.079(-6)? (STDERR)         'apigw-requestid': 'O2rMJjhzvHcEJfw='
+W20250805-16:55:35.079(-6)? (STDERR)       },
+W20250805-16:55:35.079(-6)? (STDERR)       body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:35.079(-6)? (STDERR)       bodyUsed: true,
+W20250805-16:55:35.079(-6)? (STDERR)       ok: false,
+W20250805-16:55:35.079(-6)? (STDERR)       redirected: false,
+W20250805-16:55:35.079(-6)? (STDERR)       type: 'basic',
+W20250805-16:55:35.079(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:35.079(-6)? (STDERR)     },
+W20250805-16:55:35.080(-6)? (STDERR)     'body$': '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}'
+W20250805-16:55:35.080(-6)? (STDERR)   },
+W20250805-16:55:35.080(-6)? (STDERR)   detail: [
+W20250805-16:55:35.080(-6)? (STDERR)     {
+W20250805-16:55:35.080(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.080(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.080(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.080(-6)? (STDERR)       input: '',
+W20250805-16:55:35.080(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.081(-6)? (STDERR)     },
+W20250805-16:55:35.081(-6)? (STDERR)     {
+W20250805-16:55:35.081(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.081(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.081(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.081(-6)? (STDERR)       input: '',
+W20250805-16:55:35.081(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.081(-6)? (STDERR)     },
+W20250805-16:55:35.081(-6)? (STDERR)     {
+W20250805-16:55:35.081(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.081(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.081(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.081(-6)? (STDERR)       input: '',
+W20250805-16:55:35.081(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.081(-6)? (STDERR)     },
+W20250805-16:55:35.081(-6)? (STDERR)     {
+W20250805-16:55:35.081(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.081(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.081(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.081(-6)? (STDERR)       input: '',
+W20250805-16:55:35.081(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.081(-6)? (STDERR)     }
+W20250805-16:55:35.081(-6)? (STDERR)   ]
+W20250805-16:55:35.081(-6)? (STDERR) }
+I20250805-16:55:35.081(-6)? 📤 Registration API Request for PA: {
+I20250805-16:55:35.081(-6)?   "registrationImportType": "REGULAR",
+I20250805-16:55:35.081(-6)?   "registrationDate": "2016-09-01",
+I20250805-16:55:35.081(-6)?   "registrationEmail": "james.lopez@gmail.com",
+I20250805-16:55:35.081(-6)?   "registrationKey": "",
+I20250805-16:55:35.081(-6)?   "deregistrationKey": "",
+I20250805-16:55:35.081(-6)?   "registrationRequested": "",
+I20250805-16:55:35.081(-6)?   "registrationCompleted": "",
+I20250805-16:55:35.081(-6)?   "deregistrationRequested": "",
+I20250805-16:55:35.081(-6)?   "deregistrationCompleted": "",
+I20250805-16:55:35.081(-6)?   "autoRegistered": false,
+I20250805-16:55:35.081(-6)?   "registrationsRegime": "STANDARD",
+I20250805-16:55:35.081(-6)?   "changeRegimeStatus": "REQUESTED",
+I20250805-16:55:35.081(-6)?   "countryCode": "US",
+I20250805-16:55:35.081(-6)?   "stateCode": "PA",
+I20250805-16:55:35.081(-6)?   "stateName": "Pennsylvania",
+I20250805-16:55:35.081(-6)?   "filingFrequency": "MONTHLY",
+I20250805-16:55:35.081(-6)?   "filingDays": 15,
+I20250805-16:55:35.081(-6)?   "username": "test7_horizon_technology_partners-pa",
+I20250805-16:55:35.081(-6)?   "comment": "",
+I20250805-16:55:35.081(-6)?   "createFilingsFrom": "2025-08-01",
+I20250805-16:55:35.081(-6)?   "initialSync": false,
+I20250805-16:55:35.081(-6)?   "amountFees": 0,
+I20250805-16:55:35.081(-6)?   "vda": false,
+I20250805-16:55:35.082(-6)?   "imported": false,
+I20250805-16:55:35.082(-6)?   "salesTaxId": "ST-qxda2-r2p0h",
+I20250805-16:55:35.082(-6)?   "sstImport": false,
+I20250805-16:55:35.082(-6)?   "passwordPlainText": "secret",
+I20250805-16:55:35.082(-6)?   "passwordMetadataPlainText": "secret-meta"
+I20250805-16:55:35.082(-6)? }
+W20250805-16:55:35.222(-6)? (STDERR) ❌ Registration API call failed for PA: BackendSrcRegistrationsResponsesValidationErrorResponse: API error occurred: {"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}],"request$":{},"response$":{},"body$":"{\"detail\":[{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}}]}"}
+W20250805-16:55:35.223(-6)? (STDERR)     at Object.transform (packages/modules.js:4116:12)
+W20250805-16:55:35.223(-6)? (STDERR)     at ZodEffects._parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:3309:39)
+W20250805-16:55:35.223(-6)? (STDERR)     at ZodEffects._parseSync (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:106:29)
+W20250805-16:55:35.223(-6)? (STDERR)     at ZodEffects.safeParse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:135:29)
+W20250805-16:55:35.223(-6)? (STDERR)     at ZodEffects.parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:117:29)
+W20250805-16:55:35.223(-6)? (STDERR)     at safeParseResponse.request.request (packages/modules.js:1844:74)
+W20250805-16:55:35.223(-6)? (STDERR)     at safeParseResponse (packages/modules.js:1869:32)
+W20250805-16:55:35.223(-6)? (STDERR)     at matchFunc (packages/modules.js:1844:28)
+W20250805-16:55:35.223(-6)? (STDERR)     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+W20250805-16:55:35.223(-6)? (STDERR)     at $do (packages/modules.js:25476:22) {
+W20250805-16:55:35.223(-6)? (STDERR)   statusCode: 422,
+W20250805-16:55:35.223(-6)? (STDERR)   body: '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}',
+W20250805-16:55:35.223(-6)? (STDERR)   headers: Headers {
+W20250805-16:55:35.223(-6)? (STDERR)     date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.223(-6)? (STDERR)     'content-type': 'application/json',
+W20250805-16:55:35.223(-6)? (STDERR)     'content-length': '836',
+W20250805-16:55:35.223(-6)? (STDERR)     connection: 'keep-alive',
+W20250805-16:55:35.223(-6)? (STDERR)     'apigw-requestid': 'O2rMLguTPHcEJiw='
+W20250805-16:55:35.223(-6)? (STDERR)   },
+W20250805-16:55:35.223(-6)? (STDERR)   contentType: 'application/json',
+W20250805-16:55:35.223(-6)? (STDERR)   rawResponse: Response {
+W20250805-16:55:35.223(-6)? (STDERR)     status: 422,
+W20250805-16:55:35.223(-6)? (STDERR)     statusText: 'Unprocessable Entity',
+W20250805-16:55:35.223(-6)? (STDERR)     headers: Headers {
+W20250805-16:55:35.223(-6)? (STDERR)       date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.224(-6)? (STDERR)       'content-type': 'application/json',
+W20250805-16:55:35.224(-6)? (STDERR)       'content-length': '836',
+W20250805-16:55:35.224(-6)? (STDERR)       connection: 'keep-alive',
+W20250805-16:55:35.224(-6)? (STDERR)       'apigw-requestid': 'O2rMLguTPHcEJiw='
+W20250805-16:55:35.224(-6)? (STDERR)     },
+W20250805-16:55:35.224(-6)? (STDERR)     body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:35.224(-6)? (STDERR)     bodyUsed: true,
+W20250805-16:55:35.224(-6)? (STDERR)     ok: false,
+W20250805-16:55:35.224(-6)? (STDERR)     redirected: false,
+W20250805-16:55:35.224(-6)? (STDERR)     type: 'basic',
+W20250805-16:55:35.224(-6)? (STDERR)     url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:35.224(-6)? (STDERR)   },
+W20250805-16:55:35.224(-6)? (STDERR)   'data$': {
+W20250805-16:55:35.224(-6)? (STDERR)     detail: [ [Object], [Object], [Object], [Object] ],
+W20250805-16:55:35.224(-6)? (STDERR)     'request$': Request {
+W20250805-16:55:35.224(-6)? (STDERR)       method: 'POST',
+W20250805-16:55:35.224(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations',
+W20250805-16:55:35.224(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:35.224(-6)? (STDERR)         'Content-Type': 'application/json',
+W20250805-16:55:35.224(-6)? (STDERR)         Accept: 'application/json',
+W20250805-16:55:35.224(-6)? (STDERR)         cookie: '',
+W20250805-16:55:35.224(-6)? (STDERR)         'x-api-key': '761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6',
+W20250805-16:55:35.224(-6)? (STDERR)         'x-organization-id': 'orgn_LXbGwSmsTkgzh',
+W20250805-16:55:35.224(-6)? (STDERR)         'user-agent': 'speakeasy-sdk/typescript 0.8.1 2.670.1 1.0.0 @kintsugi-tax/tax-platform-sdk'
+W20250805-16:55:35.224(-6)? (STDERR)       },
+W20250805-16:55:35.224(-6)? (STDERR)       destination: '',
+W20250805-16:55:35.224(-6)? (STDERR)       referrer: 'about:client',
+W20250805-16:55:35.224(-6)? (STDERR)       referrerPolicy: '',
+W20250805-16:55:35.224(-6)? (STDERR)       mode: 'cors',
+W20250805-16:55:35.224(-6)? (STDERR)       credentials: 'same-origin',
+W20250805-16:55:35.225(-6)? (STDERR)       cache: 'default',
+W20250805-16:55:35.225(-6)? (STDERR)       redirect: 'follow',
+W20250805-16:55:35.225(-6)? (STDERR)       integrity: '',
+W20250805-16:55:35.225(-6)? (STDERR)       keepalive: false,
+W20250805-16:55:35.225(-6)? (STDERR)       isReloadNavigation: false,
+W20250805-16:55:35.225(-6)? (STDERR)       isHistoryNavigation: false,
+W20250805-16:55:35.227(-6)? (STDERR)       signal: AbortSignal { aborted: false }
+W20250805-16:55:35.227(-6)? (STDERR)     },
+W20250805-16:55:35.227(-6)? (STDERR)     'response$': Response {
+W20250805-16:55:35.227(-6)? (STDERR)       status: 422,
+W20250805-16:55:35.227(-6)? (STDERR)       statusText: 'Unprocessable Entity',
+W20250805-16:55:35.227(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:35.227(-6)? (STDERR)         date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.228(-6)? (STDERR)         'content-type': 'application/json',
+W20250805-16:55:35.229(-6)? (STDERR)         'content-length': '836',
+W20250805-16:55:35.229(-6)? (STDERR)         connection: 'keep-alive',
+W20250805-16:55:35.229(-6)? (STDERR)         'apigw-requestid': 'O2rMLguTPHcEJiw='
+W20250805-16:55:35.229(-6)? (STDERR)       },
+W20250805-16:55:35.229(-6)? (STDERR)       body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:35.229(-6)? (STDERR)       bodyUsed: true,
+W20250805-16:55:35.229(-6)? (STDERR)       ok: false,
+W20250805-16:55:35.229(-6)? (STDERR)       redirected: false,
+W20250805-16:55:35.230(-6)? (STDERR)       type: 'basic',
+W20250805-16:55:35.230(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:35.230(-6)? (STDERR)     },
+W20250805-16:55:35.230(-6)? (STDERR)     'body$': '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}'
+W20250805-16:55:35.230(-6)? (STDERR)   },
+W20250805-16:55:35.230(-6)? (STDERR)   detail: [
+W20250805-16:55:35.230(-6)? (STDERR)     {
+W20250805-16:55:35.230(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.230(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.230(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.230(-6)? (STDERR)       input: '',
+W20250805-16:55:35.230(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.230(-6)? (STDERR)     },
+W20250805-16:55:35.230(-6)? (STDERR)     {
+W20250805-16:55:35.230(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.230(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.230(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.230(-6)? (STDERR)       input: '',
+W20250805-16:55:35.230(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.230(-6)? (STDERR)     },
+W20250805-16:55:35.231(-6)? (STDERR)     {
+W20250805-16:55:35.231(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.231(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.231(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.231(-6)? (STDERR)       input: '',
+W20250805-16:55:35.231(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.231(-6)? (STDERR)     },
+W20250805-16:55:35.231(-6)? (STDERR)     {
+W20250805-16:55:35.231(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.231(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.231(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.231(-6)? (STDERR)       input: '',
+W20250805-16:55:35.231(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.231(-6)? (STDERR)     }
+W20250805-16:55:35.231(-6)? (STDERR)   ]
+W20250805-16:55:35.231(-6)? (STDERR) }
+W20250805-16:55:35.231(-6)? (STDERR) ❌ Error creating registration for PA: BackendSrcRegistrationsResponsesValidationErrorResponse: API error occurred: {"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}],"request$":{},"response$":{},"body$":"{\"detail\":[{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"registration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_requested\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}},{\"type\":\"datetime_from_date_parsing\",\"loc\":[\"body\",\"REGULAR\",\"deregistration_completed\"],\"msg\":\"Input should be a valid datetime or date, input is too short\",\"input\":\"\",\"ctx\":{\"error\":\"input is too short\"}}]}"}
+W20250805-16:55:35.231(-6)? (STDERR)     at Object.transform (packages/modules.js:4116:12)
+W20250805-16:55:35.232(-6)? (STDERR)     at ZodEffects._parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:3309:39)
+W20250805-16:55:35.232(-6)? (STDERR)     at ZodEffects._parseSync (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:106:29)
+W20250805-16:55:35.232(-6)? (STDERR)     at ZodEffects.safeParse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:135:29)
+W20250805-16:55:35.232(-6)? (STDERR)     at ZodEffects.parse (/Users/ryanle/workspace/kintsugi-demos/kintsugi-serves/node_modules/zod/v3/types.cjs:117:29)
+W20250805-16:55:35.232(-6)? (STDERR)     at safeParseResponse.request.request (packages/modules.js:1844:74)
+W20250805-16:55:35.232(-6)? (STDERR)     at safeParseResponse (packages/modules.js:1869:32)
+W20250805-16:55:35.232(-6)? (STDERR)     at matchFunc (packages/modules.js:1844:28)
+W20250805-16:55:35.232(-6)? (STDERR)     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+W20250805-16:55:35.232(-6)? (STDERR)     at $do (packages/modules.js:25476:22) {
+W20250805-16:55:35.232(-6)? (STDERR)   statusCode: 422,
+W20250805-16:55:35.232(-6)? (STDERR)   body: '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}',
+W20250805-16:55:35.232(-6)? (STDERR)   headers: Headers {
+W20250805-16:55:35.232(-6)? (STDERR)     date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.232(-6)? (STDERR)     'content-type': 'application/json',
+W20250805-16:55:35.232(-6)? (STDERR)     'content-length': '836',
+W20250805-16:55:35.232(-6)? (STDERR)     connection: 'keep-alive',
+W20250805-16:55:35.232(-6)? (STDERR)     'apigw-requestid': 'O2rMLguTPHcEJiw='
+W20250805-16:55:35.232(-6)? (STDERR)   },
+W20250805-16:55:35.232(-6)? (STDERR)   contentType: 'application/json',
+W20250805-16:55:35.232(-6)? (STDERR)   rawResponse: Response {
+W20250805-16:55:35.232(-6)? (STDERR)     status: 422,
+W20250805-16:55:35.232(-6)? (STDERR)     statusText: 'Unprocessable Entity',
+W20250805-16:55:35.232(-6)? (STDERR)     headers: Headers {
+W20250805-16:55:35.232(-6)? (STDERR)       date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.232(-6)? (STDERR)       'content-type': 'application/json',
+W20250805-16:55:35.232(-6)? (STDERR)       'content-length': '836',
+W20250805-16:55:35.232(-6)? (STDERR)       connection: 'keep-alive',
+W20250805-16:55:35.232(-6)? (STDERR)       'apigw-requestid': 'O2rMLguTPHcEJiw='
+W20250805-16:55:35.232(-6)? (STDERR)     },
+W20250805-16:55:35.232(-6)? (STDERR)     body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:35.232(-6)? (STDERR)     bodyUsed: true,
+W20250805-16:55:35.233(-6)? (STDERR)     ok: false,
+W20250805-16:55:35.233(-6)? (STDERR)     redirected: false,
+W20250805-16:55:35.233(-6)? (STDERR)     type: 'basic',
+W20250805-16:55:35.233(-6)? (STDERR)     url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:35.233(-6)? (STDERR)   },
+W20250805-16:55:35.233(-6)? (STDERR)   'data$': {
+W20250805-16:55:35.233(-6)? (STDERR)     detail: [ [Object], [Object], [Object], [Object] ],
+W20250805-16:55:35.233(-6)? (STDERR)     'request$': Request {
+W20250805-16:55:35.233(-6)? (STDERR)       method: 'POST',
+W20250805-16:55:35.233(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations',
+W20250805-16:55:35.233(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:35.233(-6)? (STDERR)         'Content-Type': 'application/json',
+W20250805-16:55:35.233(-6)? (STDERR)         Accept: 'application/json',
+W20250805-16:55:35.233(-6)? (STDERR)         cookie: '',
+W20250805-16:55:35.233(-6)? (STDERR)         'x-api-key': '761d220f9d2adfa14ce6d4ad41b62ea91b346d963241ac30f24e2b3c5113e47d9fc1250ddf54e3776b6ff72d1cd8eca6',
+W20250805-16:55:35.233(-6)? (STDERR)         'x-organization-id': 'orgn_LXbGwSmsTkgzh',
+W20250805-16:55:35.233(-6)? (STDERR)         'user-agent': 'speakeasy-sdk/typescript 0.8.1 2.670.1 1.0.0 @kintsugi-tax/tax-platform-sdk'
+W20250805-16:55:35.233(-6)? (STDERR)       },
+W20250805-16:55:35.233(-6)? (STDERR)       destination: '',
+W20250805-16:55:35.233(-6)? (STDERR)       referrer: 'about:client',
+W20250805-16:55:35.233(-6)? (STDERR)       referrerPolicy: '',
+W20250805-16:55:35.233(-6)? (STDERR)       mode: 'cors',
+W20250805-16:55:35.233(-6)? (STDERR)       credentials: 'same-origin',
+W20250805-16:55:35.233(-6)? (STDERR)       cache: 'default',
+W20250805-16:55:35.233(-6)? (STDERR)       redirect: 'follow',
+W20250805-16:55:35.233(-6)? (STDERR)       integrity: '',
+W20250805-16:55:35.233(-6)? (STDERR)       keepalive: false,
+W20250805-16:55:35.233(-6)? (STDERR)       isReloadNavigation: false,
+W20250805-16:55:35.233(-6)? (STDERR)       isHistoryNavigation: false,
+W20250805-16:55:35.233(-6)? (STDERR)       signal: AbortSignal { aborted: false }
+W20250805-16:55:35.233(-6)? (STDERR)     },
+W20250805-16:55:35.233(-6)? (STDERR)     'response$': Response {
+W20250805-16:55:35.233(-6)? (STDERR)       status: 422,
+W20250805-16:55:35.233(-6)? (STDERR)       statusText: 'Unprocessable Entity',
+W20250805-16:55:35.235(-6)? (STDERR)       headers: Headers {
+W20250805-16:55:35.235(-6)? (STDERR)         date: 'Tue, 05 Aug 2025 22:55:35 GMT',
+W20250805-16:55:35.235(-6)? (STDERR)         'content-type': 'application/json',
+W20250805-16:55:35.235(-6)? (STDERR)         'content-length': '836',
+W20250805-16:55:35.236(-6)? (STDERR)         connection: 'keep-alive',
+W20250805-16:55:35.236(-6)? (STDERR)         'apigw-requestid': 'O2rMLguTPHcEJiw='
+W20250805-16:55:35.236(-6)? (STDERR)       },
+W20250805-16:55:35.236(-6)? (STDERR)       body: ReadableStream { locked: true, state: 'closed', supportsBYOB: true },
+W20250805-16:55:35.236(-6)? (STDERR)       bodyUsed: true,
+W20250805-16:55:35.237(-6)? (STDERR)       ok: false,
+W20250805-16:55:35.237(-6)? (STDERR)       redirected: false,
+W20250805-16:55:35.237(-6)? (STDERR)       type: 'basic',
+W20250805-16:55:35.238(-6)? (STDERR)       url: 'https://dev-api.trykintsugi.com/v1/registrations'
+W20250805-16:55:35.238(-6)? (STDERR)     },
+W20250805-16:55:35.238(-6)? (STDERR)     'body$': '{"detail":[{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","registration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_requested"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}},{"type":"datetime_from_date_parsing","loc":["body","REGULAR","deregistration_completed"],"msg":"Input should be a valid datetime or date, input is too short","input":"","ctx":{"error":"input is too short"}}]}'
+W20250805-16:55:35.252(-6)? (STDERR)   },
+W20250805-16:55:35.252(-6)? (STDERR)   detail: [
+W20250805-16:55:35.252(-6)? (STDERR)     {
+W20250805-16:55:35.252(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.252(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.252(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.252(-6)? (STDERR)       input: '',
+W20250805-16:55:35.252(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.252(-6)? (STDERR)     },
+W20250805-16:55:35.252(-6)? (STDERR)     {
+W20250805-16:55:35.252(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.253(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.253(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.253(-6)? (STDERR)       input: '',
+W20250805-16:55:35.253(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.253(-6)? (STDERR)     },
+W20250805-16:55:35.253(-6)? (STDERR)     {
+W20250805-16:55:35.253(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.253(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.253(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.253(-6)? (STDERR)       input: '',
+W20250805-16:55:35.253(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.253(-6)? (STDERR)     },
+W20250805-16:55:35.253(-6)? (STDERR)     {
+W20250805-16:55:35.253(-6)? (STDERR)       type: 'datetime_from_date_parsing',
+W20250805-16:55:35.253(-6)? (STDERR)       loc: [Array],
+W20250805-16:55:35.254(-6)? (STDERR)       msg: 'Input should be a valid datetime or date, input is too short',
+W20250805-16:55:35.254(-6)? (STDERR)       input: '',
+W20250805-16:55:35.254(-6)? (STDERR)       ctx: [Object]
+W20250805-16:55:35.254(-6)? (STDERR)     }
+W20250805-16:55:35.254(-6)? (STDERR)   ]
+W20250805-16:55:35.254(-6)? (STDERR) }
+I20250805-16:55:35.254(-6)? ✅ Economic nexus registrations completed: 0 succeeded, 4 failed

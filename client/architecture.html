@@ -1,0 +1,789 @@
+<!-- Kintsugi Architecture Template -->
+<template name="kintsugiArchitecture">
+  <div class="architecture-page">
+    <div class="section">
+      <!-- Header -->
+      <div class="architecture-header">
+        <h1 class="title is-2">
+          <span class="icon has-text-primary">
+            <i class="fas fa-sitemap"></i>
+          </span>
+          Kintsugi Architecture
+        </h1>
+        <p class="subtitle is-4">
+          A comprehensive guide for technical parties and product managers
+        </p>
+        <div class="notification is-info">
+          <p><strong>Purpose:</strong> This guide demonstrates how to white-label Kintsugi's sales tax compliance APIs into your existing software, providing a complete tax automation solution for your customers.</p>
+        </div>
+        
+
+      </div>
+
+      <!-- Main Content with Sidebar -->
+      <div class="columns">
+        <!-- Main Content -->
+        <div class="column is-7">
+          <div class="architecture-content">
+
+            <!-- System Overview -->
+            <section id="system-overview" class="content-section">
+              <h2 class="title is-3">
+                <span class="icon has-text-info">
+                  <i class="fas fa-diagram-project"></i>
+                </span>
+                System Architecture & Integration Strategy
+              </h2>
+              <div class="content">
+                <p class="is-size-5">The Kintsugi integration operates as an <strong>embedded compliance layer</strong> that extends your existing platform without requiring architectural changes to your core systems.</p>
+                
+                <div class="diagram-container" data-diagram="system-overview">
+                  <div id="system-overview-diagram">
+                    <div class="mermaid">
+graph TB
+    subgraph "Your Existing Platform"
+        direction TB
+        YP1["👥 Client Management<br/>User accounts, billing, support"]
+        YP2["💼 Core Business Logic<br/>Your main product/service"]
+        YP3["🎨 User Interface<br/>Web app, mobile, API"]
+        YP4["🔐 Authentication & Security<br/>User auth, permissions"]
+    end
+    
+    subgraph "Kintsugi Integration Layer"
+        direction TB
+        IL1["🔌 API Integration<br/>RESTful endpoints + SDK"]
+        IL2["🔄 Data Sync<br/>Organization & product mapping"]
+        IL3["📊 Tax Processing<br/>Real-time calculations"]
+        IL4["📋 Compliance Automation<br/>Filing & reporting"]
+    end
+    
+    subgraph "Kintsugi Tax Platform"
+        direction TB
+        KP1["⚡ Tax Calculation Engine<br/>Real-time tax rates & rules"]
+        KP2["🗺️ Nexus Management<br/>Multi-state registrations"]
+        KP3["📄 Filing Automation<br/>Returns preparation & submission"]
+        KP4["🏛️ Compliance Database<br/>Audit trails & reporting"]
+    end
+    
+    subgraph "Business Benefits"
+        direction TB
+        BB1["💰 Revenue Growth<br/>$2K-5K ARR per client"]
+        BB2["🎯 Client Retention<br/>25-40% churn reduction"]
+        BB3["⚙️ Operational Efficiency<br/>95% error reduction"]
+        BB4["📈 Market Expansion<br/>Enterprise-ready compliance"]
+    end
+    
+    YP1 --> IL1
+    YP2 --> IL2
+    YP3 --> IL3
+    YP4 --> IL4
+    
+    IL1 --> KP1
+    IL2 --> KP2
+    IL3 --> KP3
+    IL4 --> KP4
+    
+    KP1 --> BB1
+    KP2 --> BB2
+    KP3 --> BB3
+    KP4 --> BB4
+    
+    classDef yourPlatform fill:#e3f2fd,stroke:#1976d2,stroke-width:3px
+    classDef integration fill:#fff3e0,stroke:#f57c00,stroke-width:3px
+    classDef kintsugi fill:#e8f5e8,stroke:#388e3c,stroke-width:3px
+    classDef benefits fill:#f3e5f5,stroke:#7b1fa2,stroke-width:3px
+    
+    class YP1,YP2,YP3,YP4 yourPlatform
+    class IL1,IL2,IL3,IL4 integration
+    class KP1,KP2,KP3,KP4 kintsugi
+    class BB1,BB2,BB3,BB4 benefits
+                    </div>
+                  </div>
+                  <div class="diagram-preview-hint">Click to expand diagram</div>
+                </div>
+                
+                <h4 class="title is-4">
+                  <span class="icon has-text-primary"><i class="fas fa-building"></i></span>
+                  Integration Patterns by Platform Type
+                </h4>
+
+                <div class="columns">
+                  <div class="column">
+                    <div class="box has-background-info-light">
+                      <h5 class="subtitle is-6 has-text-weight-bold has-text-info">SaaS Platforms</h5>
+                      <p><strong>Best For:</strong> Multi-tenant applications, subscription services</p>
+                      <p><strong>Pattern:</strong> Organization-per-tenant with shared compliance infrastructure</p>
+                      <div class="tags">
+                        <span class="tag is-info">Tenant Isolation</span>
+                        <span class="tag is-info">Shared Resources</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="column">
+                    <div class="box has-background-success-light">
+                      <h5 class="subtitle is-6 has-text-weight-bold has-text-success">Professional Services</h5>
+                      <p><strong>Best For:</strong> Accounting firms, business consultants, service providers</p>
+                      <p><strong>Pattern:</strong> Client-specific organizations with dedicated compliance workflows</p>
+                      <div class="tags">
+                        <span class="tag is-success">Client Segregation</span>
+                        <span class="tag is-success">Custom Workflows</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="columns">
+                  <div class="column">
+                    <div class="box has-background-warning-light">
+                      <h5 class="subtitle is-6 has-text-weight-bold has-text-warning">E-commerce Platforms</h5>
+                      <p><strong>Best For:</strong> Online marketplaces, retail platforms, dropshipping services</p>
+                      <p><strong>Pattern:</strong> High-volume transaction processing with real-time tax calculations at checkout</p>
+                      <div class="content">
+                        <p><strong>Key Considerations:</strong></p>
+                        <ul>
+                          <li>Sub-second API response times for checkout flow</li>
+                          <li>Automatic nexus detection based on inventory locations</li>
+                          <li>Product catalog synchronization with tax categories</li>
+                          <li>International shipping address validation</li>
+                          <li>Peak traffic handling (Black Friday, sales events)</li>
+                        </ul>
+                        <p><strong>White-Label Benefits:</strong> Your platform becomes a complete commerce solution with built-in tax compliance, eliminating the need for merchants to integrate separate tax providers.</p>
+                      </div>
+                      <div class="tags">
+                        <span class="tag is-warning">Real-time Calculation</span>
+                        <span class="tag is-warning">High Throughput</span>
+                        <span class="tag is-warning">Checkout Integration</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="column">
+                    <div class="box has-background-info-light">
+                      <h5 class="subtitle is-6 has-text-weight-bold has-text-info">Enterprise Systems</h5>
+                      <p><strong>Best For:</strong> ERP integrations, enterprise workflows, large-scale B2B operations</p>
+                      <p><strong>Pattern:</strong> Batch processing with comprehensive audit trails and approval workflows</p>
+                      <div class="content">
+                        <p><strong>Key Considerations:</strong></p>
+                        <ul>
+                          <li>Bulk transaction processing for large datasets</li>
+                          <li>Multi-entity support with consolidated reporting</li>
+                          <li>Advanced approval workflows and SOX compliance</li>
+                          <li>Custom field mapping for existing data structures</li>
+                          <li>Integration with existing financial systems (SAP, Oracle, etc.)</li>
+                        </ul>
+                        <p><strong>White-Label Benefits:</strong> Transform your enterprise software into a comprehensive tax management platform, adding significant value to existing ERP investments.</p>
+                      </div>
+                      <div class="tags">
+                        <span class="tag is-info">Batch Processing</span>
+                        <span class="tag is-info">Audit Compliance</span>
+                        <span class="tag is-info">Enterprise Security</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="notification is-primary-light">
+                  <h5 class="title is-6">
+                    <span class="icon has-text-primary"><i class="fas fa-lightbulb"></i></span>
+                    White-Label Integration Planning Framework
+                  </h5>
+                  <div class="content">
+                    <p><strong>Key decisions when planning your Kintsugi white-label integration:</strong></p>
+                    <ol>
+                      <li><strong>Transaction Volume & Performance:</strong> How many tax calculations per day? Plan for peak loads and ensure sub-second response times for real-time calculations.</li>
+                      <li><strong>Client Data Isolation:</strong> Do your clients need completely separate tax entities? Kintsugi provides organization-level isolation with dedicated API keys.</li>
+                      <li><strong>Product Catalog Strategy:</strong> How will you map your product categories to Kintsugi's tax classification system? Consider automation vs manual mapping.</li>
+                      <li><strong>Compliance Automation Level:</strong> Kintsugi handles all filing responsibilities - you choose how much control to expose to your clients (view-only dashboards vs approval workflows).</li>
+                      <li><strong>Revenue Model:</strong> How will you monetize tax compliance? Consider per-transaction fees, monthly subscriptions, or value-based pricing based on client size.</li>
+                      <li><strong>Support & Onboarding:</strong> Kintsugi provides the tax expertise - your team focuses on client success and platform integration support.</li>
+                    </ol>
+                    <div class="box has-background-success-light">
+                      <p><strong>🎯 Key Value Proposition:</strong> With Kintsugi handling all compliance complexity (calculations, filings, registrations, rate updates), your platform becomes the complete solution while you focus on your core business value.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Integration Touchpoints -->
+            <section id="integration-touchpoints" class="content-section">
+              <h2 class="title is-3">
+                <span class="icon has-text-warning">
+                  <i class="fas fa-link"></i>
+                </span>
+                API Implementation Roadmap
+              </h2>
+              <div class="content">
+                <p class="is-size-5">This section maps each API endpoint to specific business events and provides implementation guidance based on real-world usage patterns.</p>
+                
+                <div class="diagram-container" data-diagram="integration-flow">
+                  <div id="integration-flow-diagram">
+                    <div class="mermaid">
+sequenceDiagram
+    participant C as 🏢 Client Business
+    participant P as 🖥️ Your Platform
+    participant K as ⚡ Kintsugi API
+    participant T as 🏛️ Tax Authorities
+    
+    Note over C,T: 📋 Phase 1: Client Onboarding & Setup
+    
+    C->>P: 📝 Sign up for tax compliance services
+    Note right of P: Create tax infrastructure
+    P->>K: POST /organizations<br/>{"business_name": "Acme Corp"}
+    K-->>P: ✅ organization_id: "org_123"
+    P->>K: POST /api-keys<br/>{"organization_id": "org_123"}
+    K-->>P: 🔑 api_key: "key_abc"
+    
+    Note right of P: Establish nexus presence
+    P->>K: POST /registrations<br/>{"state": "CA", "start_date": "2024-01-01"}
+    K-->>P: ✅ Registration ID: "reg_456"
+    P->>K: POST /registrations<br/>{"state": "NY", "start_date": "2024-03-01"}
+    K-->>P: ✅ Registration ID: "reg_789"
+    
+    Note right of P: Setup product catalog
+    P->>K: POST /products<br/>{"name": "Widget", "category": "PHYSICAL"}
+    K-->>P: ✅ Product created with tax rules
+    P-->>C: 🎉 Tax compliance setup complete!
+    
+    Note over C,T: 💰 Phase 2: Transaction Processing
+    
+    C->>P: 🛒 Customer places order ($100, shipping to CA)
+    Note right of P: Calculate tax before payment
+    P->>K: POST /tax/estimate<br/>{"amount": 100, "ship_to": "CA"}
+    K-->>P: 💸 Tax: $8.75 (8.75% CA rate)
+    P-->>C: 💳 Total: $108.75 (including tax)
+    
+    C->>P: ✅ Payment confirmed
+    Note right of P: Record for compliance
+    P->>K: POST /transactions<br/>{"amount": 100, "tax": 8.75}
+    K-->>P: 📋 Transaction recorded for filing
+    P-->>C: 📦 Order confirmed & shipped
+    
+    Note over C,T: 📊 Phase 3: Compliance & Filing
+    
+    Note right of P: Monthly compliance check
+    P->>K: GET /filings<br/>{"period": "2024-03"}
+    K-->>P: 📄 Filing status: READY
+    P->>K: PUT /filings/fil_123/approve
+    K-->>P: ✅ Filing approved
+    K->>T: 📤 Automated filing submission
+    T-->>K: ✅ Filing accepted
+    K-->>P: 🎯 Compliance maintained
+    P-->>C: 📈 Monthly compliance report
+                    </div>
+                  </div>
+                  <div class="diagram-preview-hint">Click to expand diagram</div>
+                </div>
+                
+                <h4 class="title is-4">
+                  <span class="icon has-text-primary"><i class="fas fa-rocket"></i></span>
+                  Phase 1: Foundation APIs (Customer Onboarding)
+                </h4>
+
+                <div class="api-touchpoints">
+                  <div class="box has-background-primary-light">
+                    <h5 class="subtitle is-6 has-text-weight-bold">
+                      <span class="icon has-text-primary"><i class="fas fa-building"></i></span>
+                      Organization Creation
+                    </h5>
+                    <div class="tags has-addons">
+                      <span class="tag is-primary is-medium">POST</span>
+                      <span class="tag is-light is-medium">/organizations</span>
+                    </div>
+                    <p><strong>When to Call:</strong> Immediately when a new client signs up for tax services in your platform</p>
+                    <p><strong>Demo Implementation:</strong> Triggered in client creation form - creates the client's tax entity in Kintsugi</p>
+                    <div class="content">
+                      <h6 class="subtitle is-6">Key Parameters:</h6>
+                      <ul>
+                        <li><code>business_name</code> - Legal entity name</li>
+                        <li><code>environment</code> - "development" or "production"</li>
+                      </ul>
+                      <h6 class="subtitle is-6">Response Use:</h6>
+                      <ul>
+                        <li>Store <code>organization_id</code> in your client record</li>
+                        <li>Use for all subsequent API calls</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="box has-background-info-light">
+                    <h5 class="subtitle is-6 has-text-weight-bold">
+                      <span class="icon has-text-info"><i class="fas fa-key"></i></span>
+                      API Key Generation
+                    </h5>
+                    <div class="tags has-addons">
+                      <span class="tag is-info is-medium">POST</span>
+                      <span class="tag is-light is-medium">/api-keys</span>
+                    </div>
+                    <p><strong>When to Call:</strong> Immediately after organization creation, before any other operations</p>
+                    <p><strong>Demo Implementation:</strong> Automated in client setup flow - provides secure access for ongoing operations</p>
+                    <div class="content">
+                      <h6 class="subtitle is-6">White-Label Authentication Model:</h6>
+                      <ul>
+                        <li><strong>Partner Level:</strong> Your platform uses a master API key for client onboarding</li>
+                        <li><strong>Organization Level:</strong> Each client gets isolated API keys for data security</li>
+                        <li><strong>Dual Environment:</strong> Separate sandbox and production credentials</li>
+                      </ul>
+                      <h6 class="subtitle is-6">Security & Compliance Benefits:</h6>
+                      <ul>
+                        <li><strong>Client Data Isolation:</strong> Each organization's tax data is completely separate</li>
+                        <li><strong>SOC 2 Compliance:</strong> Kintsugi maintains enterprise-grade security standards</li>
+                        <li><strong>Audit Trails:</strong> Complete API call logging for compliance reporting</li>
+                        <li><strong>Encrypted Storage:</strong> All API keys and client data encrypted at rest and in transit</li>
+                      </ul>
+                      <h6 class="subtitle is-6">Revenue Protection:</h6>
+                      <ul>
+                        <li>Organization-specific keys prevent unauthorized access between clients</li>
+                        <li>Your platform controls all client access through your interface</li>
+                        <li>Clients cannot directly access Kintsugi - maintaining your value proposition</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="box has-background-success-light">
+                    <h5 class="subtitle is-6 has-text-weight-bold">
+                      <span class="icon has-text-success"><i class="fas fa-map-marker-alt"></i></span>
+                      Nexus Registration Setup
+                    </h5>
+                    <div class="tags has-addons">
+                      <span class="tag is-success is-medium">POST</span>
+                      <span class="tag is-light is-medium">/registrations</span>
+                    </div>
+                    <p><strong>When to Call:</strong> After gathering client's business locations and sales presence information</p>
+                    <p><strong>Demo Implementation:</strong> Creates registrations for home state + additional nexus states based on business criteria</p>
+                    <div class="content">
+                      <h6 class="subtitle is-6">Business Logic Implementation:</h6>
+                      <ul>
+                        <li>Always register home state first (incorporation state)</li>
+                        <li>Add economic nexus states based on sales thresholds</li>
+                        <li>Include physical presence states (warehouses, offices, employees)</li>
+                        <li>Set appropriate start dates (home state earliest, others after)</li>
+                      </ul>
+                      <h6 class="subtitle is-6">Demo Pattern:</h6>
+                      <ul>
+                        <li>Home state: incorporation date + 0-3 months</li>
+                        <li>Other states: on or after home state registration</li>
+                        <li>Uses realistic state selection based on business size</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="box has-background-warning-light">
+                    <h5 class="subtitle is-6 has-text-weight-bold">
+                      <span class="icon has-text-warning"><i class="fas fa-box"></i></span>
+                      Product Catalog Integration
+                    </h5>
+                    <div class="tags has-addons">
+                      <span class="tag is-warning is-medium">POST</span>
+                      <span class="tag is-light is-medium">/products</span>
+                    </div>
+                    <p><strong>When to Call:</strong> Final step of client onboarding - after nexus registrations are established</p>
+                    <p><strong>Demo Implementation:</strong> Automatically creates all sample products with proper categorization for tax rules</p>
+                    <div class="content">
+                      <h6 class="subtitle is-6">Product Classification Strategy:</h6>
+                      <ul>
+                        <li>Map your products to Kintsugi's tax categories</li>
+                        <li>Set appropriate <code>tax_exempt</code> flags</li>
+                        <li>Use <code>external_id</code> to link with your product database</li>
+                        <li>Include detailed descriptions for audit purposes</li>
+                      </ul>
+                      <h6 class="subtitle is-6">Demo Data Structure:</h6>
+                      <ul>
+                        <li>Physical goods, digital products, services</li>
+                        <li>Proper category/subcategory mapping</li>
+                        <li>External ID linking for transaction processing</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <h4 class="title is-4">
+                  <span class="icon has-text-info"><i class="fas fa-calculator"></i></span>
+                  Phase 2: Transaction Processing APIs
+                </h4>
+
+                <div class="columns">
+                  <div class="column">
+                    <div class="box has-background-info-light">
+                      <h5 class="subtitle is-6 has-text-weight-bold">Tax Calculation</h5>
+                      <div class="tags has-addons">
+                        <span class="tag is-info is-medium">POST</span>
+                        <span class="tag is-light is-medium">/tax/estimate</span>
+                      </div>
+                      <p><strong>When:</strong> Before order confirmation</p>
+                      <p><strong>Purpose:</strong> Show tax amount to customer</p>
+                      <div class="content">
+                        <p><strong>Demo Usage:</strong> Mock shopping cart provides real-time tax estimates with address-based calculations</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="column">
+                    <div class="box has-background-success-light">
+                      <h5 class="subtitle is-6 has-text-weight-bold">Transaction Recording</h5>
+                      <div class="tags has-addons">
+                        <span class="tag is-success is-medium">POST</span>
+                        <span class="tag is-light is-medium">/transactions</span>
+                      </div>
+                      <p><strong>When:</strong> After payment confirmation</p>
+                      <p><strong>Purpose:</strong> Create compliance record</p>
+                      <div class="content">
+                        <p><strong>Demo Usage:</strong> Shopping cart completion creates permanent transaction records for filing</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <h4 class="title is-4">
+                  <span class="icon has-text-link"><i class="fas fa-clipboard-check"></i></span>
+                  Phase 3: Compliance Management APIs
+                </h4>
+
+                <div class="columns">
+                  <div class="column is-6">
+                    <div class="box has-background-link-light">
+                      <h5 class="subtitle is-6 has-text-weight-bold">Filing Status Monitoring</h5>
+                      <div class="tags has-addons">
+                        <span class="tag is-link is-medium">GET</span>
+                        <span class="tag is-light is-medium">/filings</span>
+                      </div>
+                      <p><strong>Demo Feature:</strong> Dashboard displays current and past filings with status tracking</p>
+                    </div>
+                  </div>
+                  <div class="column is-6">
+                    <div class="box has-background-info-light">
+                      <h5 class="subtitle is-6 has-text-weight-bold">Filing Approval</h5>
+                      <div class="tags has-addons">
+                        <span class="tag is-warning is-medium">PUT</span>
+                        <span class="tag is-light is-medium">/filings/{id}/approve</span>
+                      </div>
+                      <p><strong>New Feature:</strong> Approve filings directly from the platform with one-click workflow</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Client Lifecycle -->
+            <section id="client-lifecycle" class="content-section">
+              <h2 class="title is-3">
+                <span class="icon has-text-primary">
+                  <i class="fas fa-user-tie"></i>
+                </span>
+                Client Lifecycle Management
+              </h2>
+              <div class="content">
+                <p>This section details the complete customer journey and how Kintsugi APIs support each phase of the relationship.</p>
+                
+                <div class="diagram-container" data-diagram="client-lifecycle">
+                  <div id="client-lifecycle-diagram">
+                    <div class="mermaid">
+                      graph LR
+                        subgraph "Phase 1: Discovery & Setup"
+                          A["🏢 New Client<br/>Onboarding"] --> B["📋 Organization<br/>Creation"]
+                          B --> C["🔑 API Key<br/>Generation"]
+                          C --> D["📍 Nexus State<br/>Registration"]
+                          D --> E["📦 Product Catalog<br/>Setup"]
+                        end
+                        
+                        subgraph "Phase 2: Operations"
+                          E --> F["💰 Tax Calculations<br/>(Real-time)"]
+                          F --> G["📊 Transaction<br/>Recording"]
+                          G --> H["📈 Compliance<br/>Monitoring"]
+                        end
+                        
+                        subgraph "Phase 3: Compliance"
+                          H --> I["📋 Filing<br/>Preparation"]
+                          I --> J["✅ Filing<br/>Approval"]
+                          J --> K["📤 Government<br/>Submission"]
+                          K --> L["✨ Filing<br/>Confirmation"]
+                        end
+                        
+                        subgraph "Phase 4: Ongoing Management"
+                          L --> M["🔄 Periodic<br/>Reviews"]
+                          M --> N["⚙️ Settings<br/>Updates"]
+                          N --> O["📈 Growth<br/>Scaling"]
+                          O --> F
+                        end
+                        
+                        style A fill:#e1f5fe
+                        style F fill:#f3e5f5
+                        style I fill:#e8f5e8
+                        style M fill:#fff3e0
+                    </div>
+                  </div>
+                  <div class="diagram-preview-hint">Click to expand diagram</div>
+                </div>
+                
+                <div class="lifecycle-phases">
+                  <h4 class="title is-4">Phase 1: Discovery & Setup</h4>
+                  <div class="timeline">
+                    <div class="timeline-item">
+                      <div class="timeline-marker is-primary"></div>
+                      <div class="timeline-content">
+                        <p class="heading">Organization Creation</p>
+                        <p>API: <code>POST /organizations</code> - Creates the client's tax entity in Kintsugi</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <div class="timeline-marker is-primary"></div>
+                      <div class="timeline-content">
+                        <p class="heading">API Key Generation</p>
+                        <p>API: <code>POST /api-keys</code> - Provides secure access for ongoing operations</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <div class="timeline-marker is-primary"></div>
+                      <div class="timeline-content">
+                        <p class="heading">Nexus Registration</p>
+                        <p>API: <code>POST /registrations</code> - Establishes tax obligations by jurisdiction</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <div class="timeline-marker is-primary"></div>
+                      <div class="timeline-content">
+                        <p class="heading">Product Catalog</p>
+                        <p>API: <code>POST /products</code> - Defines taxable products and services</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <h4 class="title is-4">Phase 2: Operations</h4>
+                  <div class="timeline">
+                    <div class="timeline-item">
+                      <div class="timeline-marker is-info"></div>
+                      <div class="timeline-content">
+                        <p class="heading">Tax Calculation</p>
+                        <p>API: <code>POST /tax/estimate</code> - Real-time tax calculation for transactions</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <div class="timeline-marker is-success"></div>
+                      <div class="timeline-content">
+                        <p class="heading">Transaction Recording</p>
+                        <p>API: <code>POST /transactions</code> - Records completed sales for compliance</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <h4 class="title is-4">Phase 3: Compliance & Reporting</h4>
+                  <div class="timeline">
+                    <div class="timeline-item">
+                      <div class="timeline-marker is-link"></div>
+                      <div class="timeline-content">
+                        <p class="heading">Dashboard Monitoring</p>
+                        <p>APIs: <code>GET /registrations</code>, <code>GET /transactions</code>, <code>GET /filings</code> - Provide comprehensive oversight</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Technical Implementation -->
+            <section id="technical-implementation" class="content-section">
+              <h2 class="title is-3">
+                <span class="icon has-text-dark">
+                  <i class="fas fa-code"></i>
+                </span>
+                Technical Implementation Details
+              </h2>
+              <div class="content">
+                <h4 class="title is-4">Authentication & Security</h4>
+                <div class="notification is-warning-light">
+                  <p><strong>Security Note:</strong> All API calls use organization-specific API keys with environment isolation (development/production).</p>
+                </div>
+                
+                <h4 class="title is-4">Error Handling & Reliability</h4>
+                <ul>
+                  <li><strong>Idempotency:</strong> Safe to retry operations</li>
+                  <li><strong>Graceful Degradation:</strong> Tax calculations default to conservative estimates</li>
+                  <li><strong>Comprehensive Logging:</strong> Full audit trail for compliance</li>
+                </ul>
+
+                <h4 class="title is-4">Data Flow Architecture</h4>
+                <div class="diagram-container" data-diagram="data-flow">
+                  <div id="data-flow-diagram">
+                    <div class="mermaid">
+                      sequenceDiagram
+                        participant YP as Your Platform
+                        participant KI as Kintsugi Integration Layer
+                        participant KA as Kintsugi API
+                        participant KT as Kintsugi Tax Engine
+                        participant GS as Government Systems
+                        
+                        Note over YP,GS: Client Onboarding Flow
+                        YP->>KI: Create new client
+                        KI->>KA: POST /organizations
+                        KA->>KT: Setup tax entity
+                        KT-->>KA: Organization ID + API Key
+                        KA-->>KI: Credentials response
+                        KI-->>YP: Client ready for operations
+                        
+                        Note over YP,GS: Product Catalog Setup
+                        YP->>KI: Sync product catalog
+                        KI->>KA: POST /products (batch)
+                        KA->>KT: Register taxable items
+                        KT-->>KA: Product classifications
+                        KA-->>KI: Catalog confirmation
+                        KI-->>YP: Products ready for tax calculation
+                        
+                        Note over YP,GS: Real-time Tax Calculation
+                        YP->>KI: Calculate tax for transaction
+                        KI->>KA: POST /calculate
+                        KA->>KT: Process tax rules
+                        KT-->>KA: Tax amount + breakdown
+                        KA-->>KI: Calculation response
+                        KI-->>YP: Tax applied to transaction
+                        
+                        Note over YP,GS: Compliance & Filing
+                        KT->>KA: Generate filing data
+                        KA->>KI: Filing ready notification
+                        KI->>YP: Review & approve filing
+                        YP->>KI: Filing approval
+                        KI->>KA: PUT /filings/{id}/approve
+                        KA->>GS: Submit to tax authorities
+                        GS-->>KA: Filing confirmation
+                        KA-->>KI: Compliance complete
+                        KI-->>YP: Filing status update
+                    </div>
+                  </div>
+                  <div class="diagram-preview-hint">Click to expand diagram</div>
+                </div>
+              </div>
+            </section>
+
+            <!-- API Reference -->
+            <section id="api-reference" class="content-section">
+              <h2 class="title is-3">
+                <span class="icon has-text-grey">
+                  <i class="fas fa-book"></i>
+                </span>
+                Quick API Reference
+              </h2>
+              <div class="content">
+                <div class="api-reference-table">
+                  <table class="table is-fullwidth is-striped">
+                    <thead>
+                      <tr>
+                        <th>Endpoint</th>
+                        <th>Method</th>
+                        <th>Purpose</th>
+                        <th>When to Use</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><code>/organizations</code></td>
+                        <td><span class="tag is-success">POST</span></td>
+                        <td>Create client tax entity</td>
+                        <td>New client onboarding</td>
+                      </tr>
+                      <tr>
+                        <td><code>/api-keys</code></td>
+                        <td><span class="tag is-success">POST</span></td>
+                        <td>Generate secure access</td>
+                        <td>After organization creation</td>
+                      </tr>
+                      <tr>
+                        <td><code>/registrations</code></td>
+                        <td><span class="tag is-success">POST</span></td>
+                        <td>Establish tax obligations</td>
+                        <td>Define nexus jurisdictions</td>
+                      </tr>
+                      <tr>
+                        <td><code>/products</code></td>
+                        <td><span class="tag is-success">POST</span></td>
+                        <td>Define product catalog</td>
+                        <td>Setup taxable items</td>
+                      </tr>
+                      <tr>
+                        <td><code>/tax/estimate</code></td>
+                        <td><span class="tag is-success">POST</span></td>
+                        <td>Calculate transaction tax</td>
+                        <td>Every sale/quote</td>
+                      </tr>
+                      <tr>
+                        <td><code>/transactions</code></td>
+                        <td><span class="tag is-success">POST</span></td>
+                        <td>Record completed sale</td>
+                        <td>After payment confirmed</td>
+                      </tr>
+                      <tr>
+                        <td><code>/registrations</code></td>
+                        <td><span class="tag is-info">GET</span></td>
+                        <td>Monitor nexus status</td>
+                        <td>Dashboard/reporting</td>
+                      </tr>
+                      <tr>
+                        <td><code>/transactions</code></td>
+                        <td><span class="tag is-info">GET</span></td>
+                        <td>View transaction history</td>
+                        <td>Dashboard/reporting</td>
+                      </tr>
+                      <tr>
+                        <td><code>/filings</code></td>
+                        <td><span class="tag is-info">GET</span></td>
+                        <td>Check filing status</td>
+                        <td>Compliance monitoring</td>
+                      </tr>
+                      <tr class="has-background-warning-light">
+                        <td><code>/filings/{id}/approve</code></td>
+                        <td><span class="tag is-warning">PUT</span></td>
+                        <td><strong>Approve filing for submission</strong></td>
+                        <td><strong>Monthly filing workflow</strong></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+              </div>
+            </section>
+
+          </div>
+        </div>
+
+        <!-- Sticky Table of Contents -->
+        <div class="column is-5">
+          <div class="toc-sidebar">
+            <div class="toc-container">
+              <h3 class="title is-5 has-text-weight-bold">
+                <span class="icon">
+                  <i class="fas fa-list"></i>
+                </span>
+                Quick Navigation
+              </h3>
+              <ul class="toc-menu">
+                <li><a href="#executive-summary" class="toc-link" data-section="executive-summary">Executive Summary</a></li>
+                <li><a href="#system-overview" class="toc-link" data-section="system-overview">Architecture & Integration Strategy</a></li>
+                <li><a href="#integration-touchpoints" class="toc-link" data-section="integration-touchpoints">API Implementation Roadmap</a></li>
+                <li><a href="#client-lifecycle" class="toc-link" data-section="client-lifecycle">Client Lifecycle Management</a></li>
+                <li><a href="#technical-implementation" class="toc-link" data-section="technical-implementation">Technical Implementation</a></li>
+                <li><a href="#api-reference" class="toc-link" data-section="api-reference">Quick API Reference</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Diagram Modal -->
+  <div id="diagram-modal" class="diagram-modal">
+    <div class="diagram-modal-content">
+      <button class="diagram-modal-close" id="close-diagram-modal">&times;</button>
+      
+      <!-- Zoom Controls -->
+      <div class="zoom-controls">
+        <button class="zoom-btn" id="zoom-in">+</button>
+        <div class="zoom-level" id="zoom-level">100%</div>
+        <button class="zoom-btn" id="zoom-out">−</button>
+      </div>
+      
+      <!-- Canvas Area -->
+      <div class="diagram-canvas" id="diagram-canvas">
+        <div class="diagram-canvas-content" id="diagram-canvas-content">
+          <div id="modal-diagram-content"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,497 @@
+<!-- Shopping Cart Modal -->
+<template name="shoppingCartModal">
+  {{#if showShoppingCart}}
+    <div class="modal is-active shopping-cart">
+      <div class="modal-background shopping-cart-close"></div>
+      <div class="modal-card">
+        <header class="modal-card-head">
+          <p class="modal-card-title">
+            <span class="icon-text">
+              <span class="icon">
+                <i class="fas fa-shopping-cart"></i>
+              </span>
+              <span>Shopping Cart - {{selectedClient.businessLegalEntity}}</span>
+            </span>
+          </p>
+          <button class="delete shopping-cart-close" aria-label="close">X</button>
+        </header>
+        
+        <section class="modal-card-body">
+          {{#if (eq shoppingCartStep 'products')}}
+            {{> productSelection}}
+          {{else if (eq shoppingCartStep 'checkout')}}
+            {{> checkoutForm}}
+          {{else if (eq shoppingCartStep 'calculation')}}
+            {{> calculationReview}}
+          {{else if (eq shoppingCartStep 'success')}}
+            {{> transactionSuccess}}
+          {{/if}}
+        </section>
+        
+        {{#unless (eq shoppingCartStep 'success')}}
+          <footer class="modal-card-foot">
+            {{#if (eq shoppingCartStep 'products')}}
+              {{#if hasCartItems}}
+                <button class="button is-primary proceed-to-checkout-btn">
+                  <span class="icon">
+                    <i class="fas fa-arrow-right"></i>
+                  </span>
+                  <span>Proceed to Checkout</span>
+                </button>
+              {{else}}
+                <button class="button is-primary proceed-to-checkout-btn" disabled>
+                  <span class="icon">
+                    <i class="fas fa-arrow-right"></i>
+                  </span>
+                  <span>Proceed to Checkout</span>
+                </button>
+              {{/if}}
+              <button class="button shopping-cart-close">Cancel</button>
+            {{else if (eq shoppingCartStep 'checkout')}}
+              <button class="button is-success confirm-cart-btn">
+                <span class="icon">
+                  <i class="fas fa-check"></i>
+                </span>
+                <span>Confirm Cart</span>
+              </button>
+              <button class="button back-to-products-btn">
+                <span class="icon">
+                  <i class="fas fa-arrow-left"></i>
+                </span>
+                <span>Back to Products</span>
+              </button>
+            {{else if (eq shoppingCartStep 'calculation')}}
+              <button class="button is-primary submit-transaction-btn">
+                <span class="icon">
+                  <i class="fas fa-paper-plane"></i>
+                </span>
+                <span>Submit Transaction</span>
+              </button>
+              {{#unless showCalculationData}}
+                <button class="button is-light view-calculation-data-btn">
+                  <span class="icon">
+                    <i class="fas fa-code"></i>
+                  </span>
+                  <span>View Calculation Data</span>
+                </button>
+              {{/unless}}
+              {{#if showCalculationData}}
+                <button class="button is-light back-to-cart-btn">
+                  <span class="icon">
+                    <i class="fas fa-arrow-left"></i>
+                  </span>
+                  <span>Back to Cart Submission</span>
+                </button>
+              {{/if}}
+            {{/if}}
+          </footer>
+        {{/unless}}
+      </div>
+    </div>
+  {{/if}}
+</template>
+
+<!-- Product Selection Template -->
+<template name="productSelection">
+  <div class="columns is-gapless-mobile">
+    <!-- Products Grid -->
+    <div class="column is-7">
+      <h4 class="title is-5" style="margin-bottom: 1rem;">Available Products</h4>
+      <div class="product-grid">
+        {{#each products}}
+          <div class="card product-card">
+            <div class="card-content">
+              <div class="product-header">
+                <span class="product-emoji">{{emoji}}</span>
+                <h5 class="product-name">{{name}}</h5>
+              </div>
+              <p class="product-description">{{description}}</p>
+              <p class="product-price">{{formatPrice price}}</p>
+              <div class="product-actions">
+                {{#if (getCartQuantity id)}}
+                  <div class="quantity-controls">
+                    <button class="button is-small remove-from-cart-btn" data-product-id="{{id}}">
+                      <span class="icon">
+                        <i class="fas fa-minus"></i>
+                      </span>
+                    </button>
+                    <span class="quantity">{{getCartQuantity id}}</span>
+                    <button class="button is-small add-to-cart-btn" data-product-id="{{id}}">
+                      <span class="icon">
+                        <i class="fas fa-plus"></i>
+                      </span>
+                    </button>
+                  </div>
+                {{else}}
+                  <button class="button is-primary add-to-cart-btn" data-product-id="{{id}}">
+                    <span class="icon">
+                      <i class="fas fa-cart-plus"></i>
+                    </span>
+                    <span>Add</span>
+                  </button>
+                {{/if}}
+              </div>
+            </div>
+          </div>
+        {{/each}}
+      </div>
+    </div>
+    
+    <!-- Shopping Cart Summary -->
+    <div class="column is-5">
+      <h4 class="title is-5" style="margin-bottom: 1rem;">Shopping Cart</h4>
+      <div class="card cart-summary">
+        <div class="card-content">
+          {{#if hasCartItems}}
+            <div class="cart-items">
+              {{#each cartItems}}
+                <div class="cart-item">
+                  <div class="cart-item-header">
+                    <span class="cart-item-emoji">{{emoji}}</span>
+                    <span class="cart-item-name">{{name}}</span>
+                    <button class="button is-small is-ghost remove-item-btn" data-product-id="{{id}}">
+                      <span class="icon">
+                        <i class="fas fa-times"></i>
+                      </span>
+                    </button>
+                  </div>
+                  <div class="cart-item-details">
+                    <span class="cart-item-quantity">Qty: {{quantity}}</span>
+                    <span class="cart-item-price">${{formatPrice (multiply quantity price)}}</span>
+                  </div>
+                </div>
+              {{/each}}
+            </div>
+            <hr>
+            <div class="cart-total">
+              <strong>Subtotal: ${{formatPrice cartSubtotal}}</strong>
+            </div>
+          {{else}}
+            <div class="empty-cart">
+              <div class="has-text-centered">
+                <span class="icon is-large has-text-grey-light">
+                  <i class="fas fa-shopping-cart fa-2x"></i>
+                </span>
+                <p class="has-text-grey">Your cart is empty</p>
+              </div>
+            </div>
+          {{/if}}
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Checkout Form Template -->
+<template name="checkoutForm">
+  <div class="columns is-gapless-mobile">
+    <!-- Order Summary -->
+    <div class="column is-5">
+      <h4 class="title is-5" style="margin-bottom: 1rem;">Order Summary</h4>
+      <div class="card">
+        <div class="card-content" style="padding: 1rem;">
+          {{#each cartItems}}
+            <div class="order-item">
+              <div class="columns is-mobile" style="margin-bottom: 0;">
+                <div class="column" style="padding: 0.25rem 0;">
+                  <span class="order-item-emoji">{{emoji}}</span>
+                  <span class="order-item-name">{{name}}</span>
+                </div>
+                <div class="column is-narrow" style="padding: 0.25rem 0;">
+                  <span class="order-item-quantity">×{{quantity}}</span>
+                </div>
+                <div class="column is-narrow" style="padding: 0.25rem 0;">
+                  <span class="order-item-price">${{formatPrice (multiply quantity price)}}</span>
+                </div>
+              </div>
+            </div>
+          {{/each}}
+          <hr style="margin: 1rem 0;">
+          <div class="order-total">
+            <div class="columns is-mobile" style="margin-bottom: 0;">
+              <div class="column" style="padding: 0.25rem 0;">
+                <strong>Subtotal:</strong>
+              </div>
+              <div class="column is-narrow" style="padding: 0.25rem 0;">
+                <strong>${{formatPrice cartSubtotal}}</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Customer Address Form -->
+    <div class="column is-7">
+      <h4 class="title is-5" style="margin-bottom: 1rem;">Customer Address</h4>
+      
+      <!-- Use Random Nexus State Button -->
+      <div style="margin-bottom: 1rem;">
+        <button type="button" class="button is-info use-random-nexus-btn">
+          <span class="icon">
+            <i class="fas fa-random"></i>
+          </span>
+          <span>Use Random Nexus State</span>
+          <span class="icon has-tooltip-arrow has-tooltip-bottom" data-tooltip="This will use an address for one of the states that we registered this client for having nexus with. It will ensure a sales tax amount other than $0.00.">
+            <i class="fas fa-info-circle"></i>
+          </span>
+        </button>
+      </div>
+      
+      <div class="card">
+        <div class="card-content" style="padding: 1rem;">
+          <form class="checkout-form">
+            <div class="columns is-multiline" style="margin-bottom: 0;">
+              <div class="column is-12" style="padding-bottom: 0.5rem;">
+                <div class="field" style="margin-bottom: 0.75rem;">
+                  <label class="label" style="margin-bottom: 0.25rem;">Street Address 1 *</label>
+                  <div class="control">
+                    <input class="input" type="text" name="street1" value="{{checkoutData.address.street1}}" placeholder="123 Main St" required>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="column is-12" style="padding-bottom: 0.5rem;">
+                <div class="field" style="margin-bottom: 0.75rem;">
+                  <label class="label" style="margin-bottom: 0.25rem;">Street Address 2</label>
+                  <div class="control">
+                    <input class="input" type="text" name="street2" value="{{checkoutData.address.street2}}" placeholder="Apt 4B">
+                  </div>
+                </div>
+              </div>
+              
+              <div class="column is-8" style="padding-bottom: 0.5rem;">
+                <div class="field" style="margin-bottom: 0.75rem;">
+                  <label class="label" style="margin-bottom: 0.25rem;">City *</label>
+                  <div class="control">
+                    <input class="input" type="text" name="city" value="{{checkoutData.address.city}}" placeholder="Cedar City" required>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="column is-4" style="padding-bottom: 0.5rem;">
+                <div class="field" style="margin-bottom: 0.75rem;">
+                  <label class="label" style="margin-bottom: 0.25rem;">State *</label>
+                  <div class="control">
+                    <div class="select is-fullwidth">
+                      <select name="state" required>
+                        <option value="">Select State</option>
+                        {{#each allStatesWithNames}}
+                          <option value="{{code}}" {{selectedIf code ../checkoutData.address.state}}>{{name}}</option>
+                        {{/each}}
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="column is-6" style="padding-bottom: 0;">
+                <div class="field" style="margin-bottom: 0.75rem;">
+                  <label class="label" style="margin-bottom: 0.25rem;">ZIP Code *</label>
+                  <div class="control">
+                    <input class="input" type="text" name="zipCode" value="{{checkoutData.address.zipCode}}" placeholder="84721" required>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="column is-6" style="padding-bottom: 0;">
+                <div class="field" style="margin-bottom: 0.75rem;">
+                  <label class="label" style="margin-bottom: 0.25rem;">Country</label>
+                  <div class="control">
+                    <input class="input" type="text" name="country" value="US" readonly>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Calculation Review Template -->
+<template name="calculationReview">
+  {{#unless showCalculationData}}
+    <div class="calculation-results">
+      <h4 class="title is-5" style="margin-bottom: 1rem;">Sales Tax Calculation Complete</h4>
+      <div class="card">
+        <div class="card-content" style="padding: 1rem;">
+          {{#if calculationResult}}
+            <!-- Single Column Compact Layout -->
+            <div style="max-width: 600px; margin: 0 auto;">
+              <!-- Order Summary Section -->
+              <div style="margin-bottom: 1.5rem;">
+                <h5 class="subtitle is-6" style="margin-bottom: 0.75rem;">Order Summary</h5>
+                <div style="background: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: 6px; padding: 0.75rem;">
+                  {{#each cartItems}}
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.25rem 0; border-bottom: 1px solid var(--border-color);">
+                      <div style="display: flex; align-items: center; gap: 0.5rem; flex: 1; min-width: 0;">
+                        <span style="font-size: 1.25rem;">{{emoji}}</span>
+                        <span style="font-size: 0.875rem; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">{{name}}</span>
+                      </div>
+                      <div style="display: flex; align-items: center; gap: 0.75rem; flex-shrink: 0;">
+                        <span style="font-size: 0.875rem; color: var(--text-secondary);">×{{quantity}}</span>
+                        <span style="font-size: 0.875rem; font-weight: 600; color: var(--text-primary); min-width: 60px; text-align: right;">${{formatPrice (multiply quantity price)}}</span>
+                      </div>
+                    </div>
+                  {{/each}}
+                </div>
+              </div>
+              
+              <!-- Tax Calculation Section -->
+              <div>
+                <h5 class="subtitle is-6" style="margin-bottom: 0.75rem;">Tax Calculation</h5>
+                <div style="background: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: 6px; padding: 0.75rem;">
+                  <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.25rem 0;">
+                    <span style="font-size: 0.875rem; color: var(--text-secondary);">Subtotal:</span>
+                    <span style="font-size: 0.875rem; font-weight: 600; color: var(--text-primary);">${{formatPrice cartSubtotal}}</span>
+                  </div>
+                  
+                  {{#if calculationResult.error}}
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.25rem 0; color: var(--danger-color);">
+                      <span style="font-size: 0.875rem;">Tax Error:</span>
+                      <span style="font-size: 0.875rem; font-weight: 600;">Error</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.25rem 0;">
+                      <span style="font-size: 0.875rem; color: var(--text-secondary);">Sales Tax:</span>
+                      <span style="font-size: 0.875rem; font-weight: 600; color: var(--text-primary);">$0.00</span>
+                    </div>
+                  {{else}}
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.25rem 0;">
+                      <span style="font-size: 0.875rem; color: var(--text-secondary);">Sales Tax:</span>
+                      <span style="font-size: 0.875rem; font-weight: 600; color: var(--text-primary);">${{formatPrice calculationResult.total_tax_amount_calculated}}</span>
+                    </div>
+                  {{/if}}
+                  
+                  <hr style="margin: 0.75rem 0; border-color: var(--border-color);">
+                  
+                  <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.25rem 0;">
+                    <span style="font-size: 1rem; font-weight: 700; color: var(--text-primary);">Total:</span>
+                    <span style="font-size: 1.125rem; font-weight: 700; color: var(--accent-color);">${{formatPrice calculationTotal}}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          {{else}}
+            <div class="has-text-centered" style="padding: 2rem;">
+              <span class="icon is-large">
+                <div class="spinner"></div>
+              </span>
+              <p>Calculating sales tax...</p>
+            </div>
+          {{/if}}
+        </div>
+      </div>
+    </div>
+  {{else}}
+    <!-- Calculation Data View -->
+    <div class="calculation-data-view">
+      <h4 class="title is-5" style="margin-bottom: 1rem;">Tax Calculation - Request & Response Data</h4>
+      <div class="columns is-gapless-mobile">
+        <div class="column is-6" style="padding-right: 0.5rem;">
+          <h5 class="subtitle is-6" style="margin-bottom: 0.75rem;">Request Body</h5>
+          <div class="code-container">
+            <pre class="code-display">{{calculationRequestData}}</pre>
+          </div>
+        </div>
+        <div class="column is-6" style="padding-left: 0.5rem;">
+          <h5 class="subtitle is-6" style="margin-bottom: 0.75rem;">Response Body</h5>
+          <div class="code-container">
+            <pre class="code-display">{{calculationResponseData}}</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  {{/unless}}
+</template>
+
+<!-- Transaction Success Template -->
+<template name="transactionSuccess">
+  {{#unless showTransactionData}}
+    <div class="transaction-success">
+      <div class="has-text-centered">
+        <span class="icon is-large has-text-success">
+          <i class="fas fa-check-circle fa-3x"></i>
+        </span>
+        <h4 class="title is-4">Transaction Submitted Successfully!</h4>
+        <p class="subtitle">Your transaction has been processed and submitted to Kintsugi.</p>
+        
+        {{#if transactionResult}}
+          <div class="card" style="margin-top: 2rem;">
+            <div class="card-content">
+              <h5 class="subtitle is-5">Transaction Details</h5>
+              <div class="transaction-summary">
+                <div class="summary-line">
+                  <span>Transaction ID:</span>
+                  <span><code>{{transactionResult.external_id}}</code></span>
+                </div>
+                <div class="summary-line">
+                  <span>Total Amount:</span>
+                  <span>${{formatPrice transactionResult.total_amount}}</span>
+                </div>
+                <div class="summary-line">
+                  <span>Tax Amount:</span>
+                  <span>${{formatPrice transactionResult.total_tax_amount_imported}}</span>
+                </div>
+                <div class="summary-line">
+                  <span>Status:</span>
+                  <span class="tag is-success">Submitted</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        {{/if}}
+        
+        <div style="margin-top: 2rem;">
+          <button class="button is-light view-transaction-data-btn">
+            <span class="icon">
+              <i class="fas fa-code"></i>
+            </span>
+            <span>View Transaction Data</span>
+          </button>
+          <button class="button is-primary shopping-cart-close">
+            <span class="icon">
+              <i class="fas fa-times"></i>
+            </span>
+            <span>Close</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  {{else}}
+    <!-- Transaction Data View -->
+    <div class="transaction-data-view">
+      <h4 class="title is-4">Transaction Submission - Request & Response Data</h4>
+      <div class="columns">
+        <div class="column is-6">
+          <h5 class="subtitle is-5">Request Body</h5>
+          <div class="code-container">
+            <pre class="code-display">{{transactionRequestData}}</pre>
+          </div>
+        </div>
+        <div class="column is-6">
+          <h5 class="subtitle is-5">Response Body</h5>
+          <div class="code-container">
+            <pre class="code-display">{{transactionResponseData}}</pre>
+          </div>
+        </div>
+      </div>
+      
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="button is-light back-to-success-btn">
+          <span class="icon">
+            <i class="fas fa-arrow-left"></i>
+          </span>
+          <span>Back to Transaction Summary</span>
+        </button>
+        <button class="button is-primary shopping-cart-close">
+          <span class="icon">
+            <i class="fas fa-times"></i>
+          </span>
+          <span>Close</span>
+        </button>
+      </div>
+    </div>
+  {{/unless}}
+</template>

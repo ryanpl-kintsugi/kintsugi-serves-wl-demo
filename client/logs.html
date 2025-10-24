@@ -1,0 +1,121 @@
+<!-- Historical Logs Template -->
+<template name="historicalLogs">
+  {{> breadcrumbs}}
+  
+  <div class="section">
+    <!-- Logs Header -->
+    <div class="level">
+      <div class="level-left">
+        <div class="level-item">
+          <h1 class="title">Historical Logs</h1>
+        </div>
+      </div>
+      <div class="level-right">
+        <div class="level-item">
+          <button class="button is-light back-to-dashboard-btn">
+            <span class="icon">
+              <i class="fas fa-arrow-left"></i>
+            </span>
+            <span>Back to Dashboard</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Date Selector -->
+    <div class="card" style="margin-bottom: 1.5rem;">
+      <div class="card-content">
+        <div class="field is-horizontal">
+          <div class="field-label is-normal">
+            <label class="label">Select Date:</label>
+          </div>
+          <div class="field-body">
+            <div class="field">
+              <div class="control">
+                <input class="input date-selector" type="date" value="{{selectedLogDate}}" style="width: 200px;">
+              </div>
+              <p class="help">Choose a date to view logs from that day</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logs Display -->
+    <div class="card">
+      <div class="card-content">
+        <h3 class="subtitle is-4">
+          <span class="icon-text">
+            <span class="icon">
+              <i class="fas fa-calendar-day"></i>
+            </span>
+            <span>Logs for {{formatLogDate selectedLogDate}}</span>
+          </span>
+        </h3>
+
+        {{#if loadingLogs}}
+          <div class="has-text-centered" style="padding: 2rem;">
+            <span class="icon">
+              <i class="fas fa-spinner fa-spin"></i>
+            </span>
+            <span>Loading logs...</span>
+          </div>
+        {{else}}
+          {{#if logsData.length}}
+            <div class="logs-container">
+              {{#each logsData}}
+                {{> logEntry}}
+              {{/each}}
+            </div>
+          {{else}}
+            <div class="has-text-centered" style="padding: 2rem;">
+              <span class="icon">
+                <i class="fas fa-info-circle"></i>
+              </span>
+              <span>No logs found for this date</span>
+            </div>
+          {{/if}}
+        {{/if}}
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Log Entry Template -->
+<template name="logEntry">
+  <div class="log-entry {{logLevelClass level}}" data-log-id="{{_id}}">
+    <div class="log-header" style="cursor: pointer;">
+      <div class="log-header-top">
+        <div class="log-meta">
+          <strong class="log-timestamp">{{formatLogTimestamp timestamp}}</strong>
+          <span class="tag {{logLevelTagClass level}}">{{level}}</span>
+        </div>
+        {{#if details}}
+          <span class="icon toggle-details">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        {{/if}}
+      </div>
+      <div class="log-message-container">
+        <span class="log-message">{{message}}</span>
+      </div>
+    </div>
+    
+    {{#if details}}
+      <div class="log-details" style="display: none;">
+        <div class="content">
+          <hr style="margin: 0.5rem 0;">
+          <div class="log-details-content">
+            <pre class="log-details-text">{{formatLogDetails details}}</pre>
+            <button class="button is-small copy-details-btn" data-details="{{stringifyDetails details}}">
+              <span class="icon">
+                <i class="fas fa-copy"></i>
+              </span>
+              <span>Copy Details</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    {{/if}}
+  </div>
+</template>

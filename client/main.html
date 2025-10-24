@@ -1,0 +1,1395 @@
+<head>
+  <title>Kintsugi Serves - Sales Tax Compliance Suite</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10.7.0/dist/mermaid.min.js"></script>
+  <script>
+    // Initialize Mermaid configuration
+    document.addEventListener('DOMContentLoaded', function() {
+      function initMermaid() {
+        if (typeof mermaid !== 'undefined') {
+          mermaid.initialize({
+            startOnLoad: false,
+            theme: 'dark',
+            themeVariables: {
+              primaryColor: '#00d1b2',
+              primaryTextColor: '#ffffff',
+              primaryBorderColor: '#00d1b2',
+              lineColor: '#dbdbdb',
+              sectionBkgColor: '#2b2b2b',
+              secondaryColor: '#48c78e',
+              tertiaryColor: '#ffdd57',
+              background: '#1e1e1e',
+              mainBkg: '#2b2b2b',
+              secondBkg: '#363636',
+              tertiaryTextColor: '#ffffff'
+            },
+            flowchart: {
+              htmlLabels: true,
+              curve: 'basis'
+            },
+            sequence: {
+              diagramMarginX: 50,
+              diagramMarginY: 20,
+              actorMargin: 50,
+              width: 150,
+              height: 65,
+              boxMargin: 10,
+              boxTextMargin: 5,
+              noteMargin: 10,
+              messageMargin: 35,
+              mirrorActors: true
+            }
+          });
+          
+          // Create a global test function for debugging
+          window.testMermaid = function() {
+            const elements = document.querySelectorAll('.mermaid');
+            if (elements.length > 0 && typeof mermaid !== 'undefined') {
+              mermaid.run().then(() => {
+              }).catch(error => {
+                console.error('=== MERMAID TEST ERROR ===', error);
+              });
+            }
+          };
+        } else {
+          setTimeout(initMermaid, 100);
+        }
+      }
+      
+      initMermaid();
+    });
+  </script>
+</head>
+
+<body>
+  {{#if currentUser}}
+    {{> dashboard}}
+  {{else}}
+    {{> loginPage}}
+  {{/if}}
+  
+  <!-- Shopping Cart Modal -->
+  {{> shoppingCartModal}}
+</body>
+
+<!-- Login Page Template -->
+<template name="loginPage">
+  <div class="login-container">
+    <div class="login-box">
+      <div class="logo-container">
+        <img src="/kintsugi-logo-white-text.svg" alt="Kintsugi" class="logo">
+      </div>
+      <h1 class="login-title">Kintsugi Serves</h1>
+      <p class="login-subtitle">Sales Tax Compliance Suite</p>
+      
+      {{#if loginError}}
+        <div class="notification is-warning">
+          {{loginError}}
+        </div>
+      {{/if}}
+      
+      <form class="login-form">
+        <div class="field">
+          <label class="label">Username</label>
+          <div class="control">
+            <input class="input" type="text" name="username" placeholder="Enter username" required>
+          </div>
+        </div>
+        
+        <div class="field">
+          <label class="label">Password</label>
+          <div class="control">
+            <input class="input" type="password" name="password" placeholder="Enter password" required>
+          </div>
+        </div>
+        
+        <div class="field">
+          <div class="control">
+            <button class="button is-primary is-fullwidth" type="submit">
+              Sign In
+            </button>
+          </div>
+        </div>
+      </form>
+      
+      <div class="login-footer">
+        <p>Demo credentials: <strong>kintsugi</strong> / <strong>kintsugi</strong></p>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Dashboard Template -->
+<template name="dashboard">
+  <!-- Top Navigation Bar -->
+  <nav class="navbar" role="navigation">
+    <div class="navbar-brand">
+      <div class="navbar-item">
+        <img src="/kintsugi-logo-white-text.svg" alt="Kintsugi" class="navbar-logo" id="navbar-logo">
+        <span class="navbar-title">Kintsugi Serves</span>
+      </div>
+    </div>
+    
+    <div class="navbar-menu">
+      <div class="navbar-end">
+        <div class="navbar-item">
+          <div class="navbar-controls">
+            <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+              <span class="theme-icon">
+                <i class="fas fa-moon"></i>
+              </span>
+            </button>
+            <div class="navbar-profile">
+              <div class="profile-info">
+                <span class="profile-icon">
+                  <i class="fas fa-user-circle"></i>
+                </span>
+                <span class="profile-name">{{currentUser.username}}</span>
+              </div>
+              <button class="button is-light logout-btn">
+                <span class="icon">
+                  <i class="fas fa-sign-out-alt"></i>
+                </span>
+                <span>Logout</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Layout with Sidebar -->
+  <div class="main-layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <ul class="sidebar-menu">
+          <li class="sidebar-item {{#unless showClientForm}}is-active{{/unless}}">
+            <a href="#" class="sidebar-link dashboard-btn">
+              <span class="sidebar-icon">
+                <i class="fas fa-tachometer-alt"></i>
+              </span>
+              <span class="sidebar-text">Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar-item {{#if showClientForm}}is-active{{/if}}">
+            <a href="#" class="sidebar-link create-client-btn">
+              <span class="sidebar-icon">
+                <i class="fas fa-plus"></i>
+              </span>
+              <span class="sidebar-text">Create Client</span>
+            </a>
+          </li>
+          <li class="sidebar-item {{#if showHistoricalLogs}}is-active{{/if}}">
+            <a href="#" class="sidebar-link historical-logs-btn">
+              <span class="sidebar-icon">
+                <i class="fas fa-history"></i>
+              </span>
+              <span class="sidebar-text">Historical Logs</span>
+            </a>
+          </li>
+          <li class="sidebar-item {{#if showUserProfile}}is-active{{/if}}">
+            <a href="#" class="sidebar-link user-profile-btn">
+              <span class="sidebar-icon">
+                <i class="fas fa-user-cog"></i>
+              </span>
+              <span class="sidebar-text">Profile Settings</span>
+            </a>
+          </li>
+          <li class="sidebar-item {{#if showArchitecture}}is-active{{/if}}">
+            <a href="#" class="sidebar-link architecture-btn">
+              <span class="sidebar-icon">
+                <i class="fas fa-sitemap"></i>
+              </span>
+              <span class="sidebar-text">Kintsugi Architecture</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="container">
+        {{#if selectedClient}}
+          {{> clientDashboard}}
+        {{else if showClientForm}}
+          {{> clientForm}}
+        {{else if showHistoricalLogs}}
+          {{> historicalLogs}}
+        {{else if showUserProfile}}
+          {{> userProfile}}
+        {{else if showArchitecture}}
+          {{> kintsugiArchitecture}}
+        {{else}}
+          {{> clientList}}
+        {{/if}}
+      </div>
+    </main>
+  </div>
+</template>
+
+<!-- Client List Template -->
+<template name="clientList">
+  <div class="section">
+    <div class="level">
+      <div class="level-left">
+        <div class="level-item">
+          <h1 class="title">Client Management</h1>
+        </div>
+      </div>
+      <div class="level-right">
+        <div class="level-item">
+          <button class="button is-primary create-client-btn">
+            <span class="icon">
+              <i class="fas fa-plus"></i>
+            </span>
+            <span>Create Client</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    {{#if clients.count}}
+      <div class="card">
+        <div class="card-content">
+          <div class="table-container">
+            <table class="table is-fullwidth is-hoverable">
+              <thead>
+                <tr>
+                  <th>Business Name</th>
+                  <th>FEIN</th>
+                  <th>Structure</th>
+                  <th>Contact</th>
+                  <th>State</th>
+                  <th>Created</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                {{#each clients}}
+                  <tr>
+                    <td>
+                      <strong>{{businessLegalEntity}}</strong>
+                      {{#if (getKintsugiEnvironment this)}}
+                        <span class="tag {{getEnvironmentTagClass this}} is-small" style="margin-left: 0.5rem;">
+                          {{getKintsugiEnvironment this}}
+                        </span>
+                      {{/if}}
+                      {{#if businessDBA}}
+                        <br><small class="has-text-grey">DBA: {{businessDBA}}</small>
+                      {{/if}}
+                    </td>
+                    <td>{{businessFEIN}}</td>
+                    <td>{{getBusinessStructureLabel businessStructure}}</td>
+                    <td>
+                      {{contactParty.name}}
+                      <br><small class="has-text-grey">{{contactParty.email}}</small>
+                    </td>
+                    <td>{{stateOfIncorporation}}</td>
+                    <td>{{formatDate createdAt}}</td>
+                    <td>
+                      <div class="buttons are-small is-grouped">
+                        <button class="button is-info edit-client-btn" data-id="{{_id}}">
+                          <span class="icon">
+                            <i class="fas fa-edit"></i>
+                          </span>
+                        </button>
+                        <button class="button is-warning delete-client-btn" data-id="{{_id}}">
+                          <span class="icon">
+                            <i class="fas fa-trash"></i>
+                          </span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                {{/each}}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    {{else}}
+      <div class="card">
+        <div class="card-content has-text-centered">
+          <div class="content">
+            <i class="fas fa-users fa-3x has-text-grey-light"></i>
+            <h3 class="title is-4">No Clients Yet</h3>
+            <p class="subtitle">Get started by creating your first client.</p>
+            <button class="button is-primary is-large create-client-btn">
+              <span class="icon">
+                <i class="fas fa-plus"></i>
+              </span>
+              <span>Create First Client</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    {{/if}}
+  </div>
+</template>
+
+<!-- Client Form Template -->
+<template name="clientForm">
+  <div class="section">
+    <div class="level">
+      <div class="level-left">
+        <div class="level-item">
+          <h1 class="title">
+            {{#if editingClient}}Edit Client{{else}}Create New Client{{/if}}
+          </h1>
+        </div>
+      </div>
+      <div class="level-right">
+        <div class="level-item">
+          <div class="buttons">
+            {{#unless editingClient}}
+              <button class="button is-warning generate-random-btn">
+                <span class="icon">
+                  <i class="fas fa-random"></i>
+                </span>
+                <span>Generate Random</span>
+              </button>
+            {{/unless}}
+            <button class="button is-light cancel-btn">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step-based Status Indicator -->
+    {{#if (or creationSteps completionStatus)}}
+      <div class="creation-status-container" style="margin-bottom: 2rem;">
+        <div class="card">
+          <div class="card-content">
+            <h4 class="subtitle is-5">
+              {{#if completionStatus}}
+                <span class="icon has-text-success">
+                  <i class="fas fa-check-circle"></i>
+                </span>
+                Client & Kintsugi Organization setup completed.
+              {{else}}
+                <span class="icon has-text-info">
+                  <i class="fas fa-cogs"></i>
+                </span>
+                Setting up Client & Kintsugi Organization
+              {{/if}}
+            </h4>
+            
+            <!-- Always show the creation steps -->
+            <div class="creation-steps">
+              {{#each creationSteps}}
+                <div class="step-item {{getStepClass this}}">
+                  <div class="step-indicator">
+                    {{#if (eq status 'completed')}}
+                      <span class="icon has-text-success">
+                        <i class="fas fa-check"></i>
+                      </span>
+                    {{else if (eq status 'active')}}
+                      <span class="icon has-text-info">
+                        <div class="spinner"></div>
+                      </span>
+                    {{else if (eq status 'error')}}
+                      <span class="icon has-text-danger">
+                        <i class="fas fa-times"></i>
+                      </span>
+                    {{else}}
+                      <span class="step-number">{{stepNumber}}</span>
+                    {{/if}}
+                  </div>
+                  <div class="step-content">
+                    <span class="step-title">{{title}}</span>
+                    {{#if (eq status 'error')}}
+                      <div class="step-error">
+                        <p class="has-text-danger">{{errorMessage}}</p>
+                        {{#if showRetry}}
+                          <button class="button is-small is-warning retry-btn" data-step="{{stepNumber}}">
+                            <span class="icon">
+                              <i class="fas fa-redo"></i>
+                            </span>
+                            <span>Retry</span>
+                          </button>
+                        {{/if}}
+                      </div>
+                    {{/if}}
+                  </div>
+                </div>
+              {{/each}}
+            </div>
+            
+            {{#if completionStatus}}
+              <div class="field" style="margin-top: 1.5rem;">
+                <div class="control">
+                  <button class="button is-primary return-dashboard-btn">
+                    <span class="icon">
+                      <i class="fas fa-arrow-left"></i>
+                    </span>
+                    <span>Return to Dashboard</span>
+                  </button>
+                </div>
+              </div>
+            {{/if}}
+          </div>
+        </div>
+      </div>
+    {{/if}}
+
+    <div class="card">
+      <div class="card-content">
+        <div class="tabs is-boxed">
+          <ul>
+            <li class="{{#if isActiveTab 'business'}}is-active{{/if}}">
+              <a data-tab="business">
+                <span class="icon is-small"><i class="fas fa-building"></i></span>
+                <span>Business Information</span>
+              </a>
+            </li>
+            <li class="{{#if isActiveTab 'contact'}}is-active{{/if}}">
+              <a data-tab="contact">
+                <span class="icon is-small"><i class="fas fa-user"></i></span>
+                <span>Contact Party</span>
+              </a>
+            </li>
+            <li class="{{#if isActiveTab 'bank'}}is-active{{/if}}">
+              <a data-tab="bank">
+                <span class="icon is-small"><i class="fas fa-university"></i></span>
+                <span>Bank Account</span>
+              </a>
+            </li>
+            <li class="{{#if isActiveTab 'responsible'}}is-active{{/if}}">
+              <a data-tab="responsible">
+                <span class="icon is-small"><i class="fas fa-user-tie"></i></span>
+                <span>Responsible Party</span>
+              </a>
+            </li>
+            <li class="{{#if isActiveTab 'kintsugi'}}is-active{{/if}}">
+              <a data-tab="kintsugi">
+                <span class="icon is-small"><i class="fas fa-cog"></i></span>
+                <span>Kintsugi Settings</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="client-form" id="clientForm">
+          {{> businessInformation}}
+          {{> contactPartyInformation}}
+          {{> bankAccountInformation}}
+          {{> responsiblePartyInformation}}
+          {{> kintsugiConfigurations}}
+          
+          <div class="field is-grouped">
+            <div class="control">
+              <button class="button is-primary" type="submit">
+                {{#if editingClient}}Update Client{{else}}Create Client{{/if}}
+              </button>
+            </div>
+            <div class="control">
+              <button class="button is-light cancel-btn" type="button">Cancel</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Breadcrumbs Component -->
+<template name="breadcrumbs">
+  <nav class="breadcrumbs">
+    <ul class="breadcrumb-list">
+      <li class="breadcrumb-item">
+        <a href="#" class="breadcrumb-link dashboard-btn">
+          <i class="fas fa-home"></i>
+          <span>Dashboard</span>
+        </a>
+      </li>
+      {{#if selectedClient}}
+        <li class="breadcrumb-separator">
+          <i class="fas fa-chevron-right"></i>
+        </li>
+        <li class="breadcrumb-item breadcrumb-current">
+          <span>Client Dashboard {{selectedClient.businessLegalEntity}}{{#if selectedClient.businessDBA}} (DBA: {{selectedClient.businessDBA}}){{/if}}</span>
+        </li>
+      {{/if}}
+      {{#if showClientForm}}
+        <li class="breadcrumb-separator">
+          <i class="fas fa-chevron-right"></i>
+        </li>
+        <li class="breadcrumb-item breadcrumb-current">
+          <span>{{#if editingClient}}Edit Client{{else}}Create Client{{/if}}</span>
+        </li>
+      {{/if}}
+            {{#if showHistoricalLogs}}
+        <li class="breadcrumb-separator">
+          <i class="fas fa-chevron-right"></i>
+        </li>
+        <li class="breadcrumb-item breadcrumb-current">
+          <span>Historical Logs</span>
+        </li>
+      {{/if}}
+      {{#if showUserProfile}}
+        <li class="breadcrumb-separator">
+          <i class="fas fa-chevron-right"></i>
+        </li>
+        <li class="breadcrumb-item breadcrumb-current">
+          <span>Profile Settings</span>
+        </li>
+      {{/if}}
+    </ul>
+  </nav>
+</template>
+
+<!-- Client Dashboard Template -->
+<template name="clientDashboard">
+  {{> breadcrumbs}}
+  
+  <div class="section">
+    <!-- Dashboard Header -->
+    <div class="level dashboard-header">
+      <div class="level-left">
+        <div class="level-item">
+          <div class="dashboard-title-container">
+            <h1 class="title">
+              Client Dashboard
+            </h1>
+            <h2>
+              {{selectedClient.businessLegalEntity}}
+            </h2>
+          </div>
+        </div>
+      </div>
+      <div class="level-right">
+        <div class="level-item">
+          <div class="buttons">
+            <button class="button is-primary refresh-dashboard-btn" data-id="{{selectedClient._id}}">
+              <span class="icon">
+                <i class="fas fa-sync-alt"></i>
+              </span>
+              <span>Refresh Dashboard</span>
+            </button>
+            <button class="button is-info edit-client-btn" data-id="{{selectedClient._id}}">
+              <span class="icon">
+                <i class="fas fa-edit"></i>
+              </span>
+              <span>Edit Client</span>
+            </button>
+            <button class="button is-success mock-checkout-btn" data-id="{{selectedClient._id}}">
+              <span class="icon">
+                <i class="fas fa-shopping-cart"></i>
+              </span>
+              <span>Mock Checkout for Client</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kintsugi Account Details -->
+    {{#if selectedClient.kintsugiConfigurations.organizationId}}
+      <div class="card" style="margin-bottom: 1.5rem;">
+        <div class="card-content">
+          <h4 class="subtitle is-5">
+            <span class="icon-text">
+              <span class="icon">
+                <i class="fas fa-key"></i>
+              </span>
+              <span>Kintsugi Account Details</span>
+            </span>
+          </h4>
+          
+          <div class="columns">
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Kintsugi Organization ID:</label>
+                <div class="control">
+                  <input class="input is-static auto-size-input" type="text" value="{{selectedClient.kintsugiConfigurations.organizationId}}" readonly>
+                </div>
+              </div>
+            </div>
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">API Key:</label>
+                <div class="control has-icons-right">
+                  <input class="input api-key-field auto-size-input" type="password" value="{{selectedClient.kintsugiConfigurations.apiKey}}" readonly data-api-key="{{selectedClient.kintsugiConfigurations.apiKey}}">
+                  <span class="icon is-small is-right">
+                    <i class="fas fa-eye api-key-toggle" style="cursor: pointer;" title="Show/Hide API Key"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    {{/if}}
+
+    <!-- Configuration Alert Banner -->
+    {{#if missingKintsugiConfig}}
+      <div class="notification is-warning">
+        <div class="content">
+          <strong>Missing Configuration:</strong> 
+          {{#unless selectedClient.kintsugiConfigurations.organizationId}}Organization ID{{/unless}}
+          {{#unless selectedClient.kintsugiConfigurations.apiKey}}{{#unless selectedClient.kintsugiConfigurations.organizationId}} and {{/unless}}API Key{{/unless}}
+          not configured. 
+          <a href="#" class="edit-client-btn" data-id="{{selectedClient._id}}">Configure here</a>
+        </div>
+      </div>
+    {{/if}}
+
+    <!-- API Error Banner -->
+    {{#if apiError}}
+      <div class="notification is-warning">
+        <button class="delete dismiss-error-btn"></button>
+        <strong>API Error:</strong> {{apiError}}
+      </div>
+    {{/if}}
+
+    <!-- Main Content with Sticky Navigation -->
+    <div class="columns">
+      <!-- Main Content Area - 10 columns -->
+      <div class="column is-10">
+        <!-- Notifications Section -->
+        <div id="notifications" class="dashboard-section">
+          <div class="card">
+            <div class="card-content">
+              <h3 class="subtitle is-4">
+                <span class="icon-text">
+                  <span class="icon">
+                    <i class="fas fa-bell"></i>
+                  </span>
+                  <span>Notifications</span>
+                </span>
+              </h3>
+              <div class="notification-list">
+                {{#each notifications}}
+                  <div class="notification is-light">
+                    <div class="content">
+                      <p><strong>{{title}}</strong></p>
+                      <p>{{message}}</p>
+                      <small class="has-text-grey">{{formatDate date}}</small>
+                    </div>
+                  </div>
+                {{else}}
+                  <div class="content has-text-centered">
+                    <p class="has-text-grey">No notifications at this time.</p>
+                  </div>
+                {{/each}}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Client Nexus States Section -->
+        <div id="nexus-states" class="dashboard-section">
+          <div class="card">
+            <div class="card-content">
+              <h3 class="subtitle is-4">
+                <span class="icon-text">
+                  <span class="icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                  </span>
+                  <span>Client Nexus States</span>
+                </span>
+              </h3>
+              
+              {{#if loadingRegistrations}}
+                <div class="has-text-centered">
+                  <div class="loader"></div>
+                  <p>Loading registrations...</p>
+                </div>
+              {{else}}
+                {{#if registrationsError}}
+                  <div class="notification is-warning">
+                    <p>{{registrationsError}}</p>
+                    <button class="button is-small is-warning retry-registrations-btn">
+                      <span class="icon">
+                        <i class="fas fa-redo"></i>
+                      </span>
+                      <span>Retry</span>
+                    </button>
+                  </div>
+                {{else}}
+                  {{#if registrationsData.length}}
+                    <div class="table-container">
+                      <table class="table is-fullwidth is-hoverable is-striped">
+                        <thead>
+                          <tr>
+                            <th>State Code</th>
+                            <th>Start Date</th>
+                            <th>Filing Frequency</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {{#each registrationsData}}
+                            <tr>
+                              <td>
+                                <span class="tag is-info">{{state_code}}</span>
+                                {{#if (eq state_code ../homeStateCode)}}
+                                  <span class="tag is-success is-small">Home</span>
+                                {{/if}}
+                              </td>
+                              <td>{{formatDate registration_date}}</td>
+                              <td>
+                                <span class="tag {{getFilingFrequencyClass filing_frequency}}">
+                                  {{filing_frequency}}
+                                </span>
+                              </td>
+                            </tr>
+                          {{/each}}
+                        </tbody>
+                      </table>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    {{#if (gt registrationsPagination.totalPages 1)}}
+                      <nav class="pagination is-centered" role="navigation">
+                        <a class="pagination-previous {{#unless (gt registrationsPagination.page 1)}}is-disabled{{/unless}}" 
+                           data-page="{{subtract registrationsPagination.page 1}}">Previous</a>
+                        <a class="pagination-next {{#unless (lt registrationsPagination.page registrationsPagination.totalPages)}}is-disabled{{/unless}}" 
+                           data-page="{{add registrationsPagination.page 1}}">Next page</a>
+                        <ul class="pagination-list">
+                          {{#each (range 1 registrationsPagination.totalPages)}}
+                            <li>
+                              <a class="pagination-link {{#if (eq this ../registrationsPagination.page)}}is-current{{/if}}" 
+                                 data-page="{{this}}">{{this}}</a>
+                            </li>
+                          {{/each}}
+                        </ul>
+                      </nav>
+                    {{/if}}
+                  {{else}}
+                    <div class="content has-text-centered">
+                      <p class="has-text-grey">No state registrations found.</p>
+                    </div>
+                  {{/if}}
+                {{/if}}
+              {{/if}}
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Sticky Navigation Sidebar - 2 columns -->
+      <div class="column is-2">
+        <div class="dashboard-nav">
+          <div class="nav-section">
+            <h4 class="nav-title">Quick Navigation</h4>
+            <nav class="nav-menu">
+              <a href="#notifications" class="nav-link" data-section="notifications">
+                <span class="icon">
+                  <i class="fas fa-bell"></i>
+                </span>
+                <span>Notifications</span>
+              </a>
+              <a href="#nexus-states" class="nav-link" data-section="nexus-states">
+                <span class="icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </span>
+                <span>Nexus States</span>
+              </a>
+              <a href="#current-filings" class="nav-link" data-section="current-filings">
+                <span class="icon">
+                  <i class="fas fa-calendar-alt"></i>
+                </span>
+                <span>Current Filings</span>
+              </a>
+              <a href="#past-filings" class="nav-link" data-section="past-filings">
+                <span class="icon">
+                  <i class="fas fa-history"></i>
+                </span>
+                <span>Past Filings</span>
+              </a>
+              <a href="#transactions" class="nav-link" data-section="transactions">
+                <span class="icon">
+                  <i class="fas fa-receipt"></i>
+                </span>
+                <span>Recent Transactions</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full Width Sections (Inside the main content area) -->
+    <div class="column is-10">
+      <!-- Current Month Filings - Full width of main content -->
+      <div id="current-filings" class="dashboard-section">
+        {{> currentFilingsTable}}
+      </div>
+      
+      <!-- Past Filings - Full width of main content -->
+      <div id="past-filings" class="dashboard-section">
+        {{> pastFilingsTable}}
+      </div>
+
+      <!-- Transactions Table - Full width of main content -->
+      <div id="transactions" class="dashboard-section">
+        <div class="card">
+          <div class="card-content">
+            {{> transactionsTable}}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Current Filings Table Template -->
+<template name="currentFilingsTable">
+  <div class="card">
+    <div class="card-content">
+      <div class="table-header">
+        <div class="table-title">
+          <h3 class="subtitle is-5">
+            <span class="icon-text">
+              <span class="icon">
+                <i class="fas fa-calendar-alt"></i>
+              </span>
+              <span>Sales Tax Filings Due This Month</span>
+            </span>
+          </h3>
+        </div>
+        <div class="table-controls">
+          <div class="button-group">
+            <button class="button {{#if showCurrentMonth}}is-primary{{else}}is-light{{/if}} current-month-btn">
+              <span class="icon">
+                <i class="fas fa-calendar"></i>
+              </span>
+              <span>Current Month</span>
+            </button>
+            <button class="button {{#unless showCurrentMonth}}is-primary{{else}}is-light{{/unless}} next-month-btn">
+              <span class="icon">
+                <i class="fas fa-calendar-plus"></i>
+              </span>
+              <span>Next Month</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {{#if loadingCurrentFilings}}
+        <div class="loading-spinner">
+          <div class="spinner"></div>
+          <p>Loading filings...</p>
+        </div>
+      {{else}}
+        {{> filingsTable filings=currentFilings tableId="current-filings"}}
+      {{/if}}
+    </div>
+  </div>
+</template>
+
+<!-- Past Filings Table Template -->
+<template name="pastFilingsTable">
+  <div class="card">
+    <div class="card-content">
+      <div class="table-header">
+        <div class="table-title">
+          <h3 class="subtitle is-5">
+            <span class="icon-text">
+              <span class="icon">
+                <i class="fas fa-history"></i>
+              </span>
+              <span>Past Filings</span>
+            </span>
+          </h3>
+        </div>
+      </div>
+
+      {{#if loadingPastFilings}}
+        <div class="loading-spinner">
+          <div class="spinner"></div>
+          <p>Loading past filings...</p>
+        </div>
+      {{else}}
+        {{> filingsTable filings=pastFilings tableId="past-filings"}}
+      {{/if}}
+    </div>
+  </div>
+</template>
+
+<!-- Reusable Filings Table Template -->
+<template name="filingsTable">
+  <div class="table-controls">
+    <div class="field">
+      <div class="control has-icons-left">
+        <input class="input is-small search-input" type="text" placeholder="Search filings..." data-table="{{tableId}}">
+        <span class="icon is-small is-left">
+          <i class="fas fa-search"></i>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-container">
+    <table class="table is-fullwidth is-hoverable is-striped" id="{{tableId}}">
+      <thead>
+        <tr>
+          <th class="sortable" data-sort="jurisdiction">
+            Jurisdiction Name
+            <i class="fas fa-sort sort-icon"></i>
+          </th>
+          <th class="sortable" data-sort="period">
+            Filing Period
+            <i class="fas fa-sort sort-icon"></i>
+          </th>
+          <th class="sortable" data-sort="status">
+            Filing Status
+            <i class="fas fa-sort sort-icon"></i>
+          </th>
+          <th class="sortable" data-sort="liability">
+            Total Tax Liability
+            <i class="fas fa-sort sort-icon"></i>
+          </th>
+          <th class="sortable" data-sort="dateFiled">
+            Filed On
+            <i class="fas fa-sort sort-icon"></i>
+          </th>
+          {{#if (eq tableId "current-filings")}}
+          <th>
+            Actions
+          </th>
+          {{/if}}
+        </tr>
+      </thead>
+      <tbody>
+        {{#each filteredFilings}}
+          <tr>
+            <td>{{jurisdictionDisplay}}</td>
+            <td>{{filingPeriodRange}}</td>
+            <td>
+              <span class="tag {{statusClass}}">{{status}}</span>
+            </td>
+            <td>${{formatCurrency liability}}</td>
+            <td>{{filedOnDisplay}}</td>
+            {{#if (eq ../tableId "current-filings")}}
+            <td>
+              {{#if (eq status "UNFILED")}}
+                <button class="button is-success is-small approve-filing-btn" data-filing-id="{{id}}" data-jurisdiction="{{jurisdictionDisplay}}">
+                  <span class="icon">
+                    <i class="fas fa-check"></i>
+                  </span>
+                  <span>Approve</span>
+                </button>
+              {{else if (eq status "FILING")}}
+                <button class="button is-success is-small" disabled>
+                  <span class="icon">
+                    <i class="fas fa-check-circle"></i>
+                  </span>
+                  <span>Approved</span>
+                </button>
+              {{/if}}
+            </td>
+            {{/if}}
+          </tr>
+        {{else}}
+          <tr>
+            <td colspan="{{#if (eq tableId "current-filings")}}6{{else}}5{{/if}}" class="has-text-centered has-text-grey">
+              No filings found
+            </td>
+          </tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+
+  {{#if hasMultiplePages}}
+    <nav class="pagination is-small" role="navigation">
+      <button class="pagination-previous {{#unless hasPrevPage}}is-disabled{{/unless}}" data-page="{{#if hasPrevPage}}{{prevPage}}{{/if}}">
+        Previous
+      </button>
+      <button class="pagination-next {{#unless hasNextPage}}is-disabled{{/unless}}" data-page="{{#if hasNextPage}}{{nextPage}}{{/if}}">
+        Next page
+      </button>
+      <ul class="pagination-list">
+        {{#each pages}}
+          <li>
+            <button class="pagination-link {{#if isCurrent}}is-current{{/if}}" data-page="{{number}}">
+              {{number}}
+            </button>
+          </li>
+        {{/each}}
+      </ul>
+    </nav>
+  {{/if}}
+</template>
+
+<!-- Transactions Table Template -->
+<template name="transactionsTable">
+  <div class="table-header">
+    <div class="table-title">
+      <h3 class="subtitle is-5">
+        <span class="icon-text">
+          <span class="icon">
+            <i class="fas fa-receipt"></i>
+          </span>
+          <span>Recent Transactions</span>
+        </span>
+      </h3>
+    </div>
+    <div class="table-controls">
+      <div class="field">
+        <div class="control has-icons-left">
+          <input class="input search-input" type="text" placeholder="Search transactions..." data-table="transactions">
+          <span class="icon is-small is-left">
+            <i class="fas fa-search"></i>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {{#if loadingTransactions}}
+    <div class="loading-spinner">
+      <div class="spinner"></div>
+      <p>Loading transactions...</p>
+    </div>
+  {{else}}
+
+    <div class="table-container">
+      <table class="table is-fullwidth is-hoverable is-striped" id="transactions">
+        <thead>
+          <tr>
+            <th class="sortable" data-sort="externalId">
+              Order ID
+              <i class="fas fa-sort sort-icon"></i>
+            </th>
+            <th class="sortable" data-sort="date">
+              Transaction Date
+              <i class="fas fa-sort sort-icon"></i>
+            </th>
+            <th class="sortable" data-sort="jurisdiction">
+              Jurisdiction
+              <i class="fas fa-sort sort-icon"></i>
+            </th>
+            <th class="sortable" data-sort="country">
+              Country
+              <i class="fas fa-sort sort-icon"></i>
+            </th>
+            <th class="sortable" data-sort="total">
+              Total
+              <i class="fas fa-sort sort-icon"></i>
+            </th>
+            <th class="sortable" data-sort="taxAmount">
+              Tax Amount
+              <i class="fas fa-sort sort-icon"></i>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each filteredTransactions}}
+            <tr>
+              <td>{{externalId}}</td>
+              <td>{{transactionDateDisplay}}</td>
+              <td>{{jurisdiction}}</td>
+              <td>{{country}}</td>
+              <td>${{formatCurrency total}}</td>
+              <td>${{formatCurrency taxAmount}}</td>
+            </tr>
+          {{else}}
+            <tr>
+              <td colspan="6" class="has-text-centered has-text-grey">
+                No transactions found
+              </td>
+            </tr>
+          {{/each}}
+        </tbody>
+      </table>
+    </div>
+
+    {{#if hasMultiplePages}}
+      <nav class="pagination is-small" role="navigation">
+        <button class="pagination-previous {{#unless hasPrevPage}}is-disabled{{/unless}}" data-page="{{#if hasPrevPage}}{{prevPage}}{{/if}}">
+          Previous
+        </button>
+        <button class="pagination-next {{#unless hasNextPage}}is-disabled{{/unless}}" data-page="{{#if hasNextPage}}{{nextPage}}{{/if}}">
+          Next page
+        </button>
+        <ul class="pagination-list">
+          {{#each pages}}
+            <li>
+              <button class="pagination-link {{#if isCurrent}}is-current{{/if}}" data-page="{{number}}">
+                {{number}}
+              </button>
+            </li>
+          {{/each}}
+        </ul>
+      </nav>
+    {{/if}}
+  {{/if}}
+</template>
+
+<!-- User Profile Template -->
+<template name="userProfile">
+  {{> breadcrumbs}}
+  
+  <div class="section">
+    <!-- Profile Header -->
+    <div class="level">
+      <div class="level-left">
+        <div class="level-item">
+          <h1 class="title">Profile Settings</h1>
+        </div>
+      </div>
+      <div class="level-right">
+        <div class="level-item">
+          <button class="button is-light back-to-dashboard-btn">
+            <span class="icon">
+              <i class="fas fa-arrow-left"></i>
+            </span>
+            <span>Back to Dashboard</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    {{#if profileError}}
+      <div class="notification is-warning">
+        <button class="delete dismiss-profile-error-btn"></button>
+        <strong>Error:</strong> {{profileError}}
+      </div>
+    {{/if}}
+
+    {{#if profileSuccess}}
+      <div class="notification is-success">
+        <button class="delete dismiss-profile-success-btn"></button>
+        <strong>Success:</strong> {{profileSuccess}}
+      </div>
+    {{/if}}
+
+    <!-- Profile Settings Form -->
+    <div class="card">
+      <div class="card-content">
+        <h3 class="subtitle is-4">
+          <span class="icon-text">
+            <span class="icon">
+              <i class="fas fa-user-cog"></i>
+            </span>
+            <span>User Preferences</span>
+          </span>
+        </h3>
+
+        <form class="profile-form" id="profileForm">
+          <div class="columns">
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Display Name</label>
+                <div class="control">
+                  <input class="input" type="text" name="displayName" value="{{userProfile.displayName}}" placeholder="Enter your display name">
+                </div>
+                <p class="help">This is how your name will appear in the application.</p>
+              </div>
+            </div>
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Email Address</label>
+                <div class="control">
+                  <input class="input" type="email" name="email" value="{{userProfile.email}}" placeholder="Enter your email address">
+                </div>
+                <p class="help">Used for notifications and account recovery.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Timezone *</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select name="timezone" required>
+                      <option value="">Select Timezone</option>
+                      {{#each timezones}}
+                        <option value="{{value}}" {{selectedIf value ../userProfile.timezone}}>{{label}}</option>
+                      {{/each}}
+                    </select>
+                  </div>
+                </div>
+                <p class="help">This affects how dates and times are displayed throughout the application.</p>
+              </div>
+            </div>
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Date Format</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select name="dateFormat">
+                      <option value="MM/DD/YYYY" {{selectedIf "MM/DD/YYYY" userProfile.dateFormat}}>MM/DD/YYYY (US)</option>
+                      <option value="DD/MM/YYYY" {{selectedIf "DD/MM/YYYY" userProfile.dateFormat}}>DD/MM/YYYY (International)</option>
+                      <option value="YYYY-MM-DD" {{selectedIf "YYYY-MM-DD" userProfile.dateFormat}}>YYYY-MM-DD (ISO)</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="help">Choose your preferred date display format.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Currency Display</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select name="currency">
+                      <option value="USD" {{selectedIf "USD" userProfile.currency}}>USD ($)</option>
+                      <option value="EUR" {{selectedIf "EUR" userProfile.currency}}>EUR (€)</option>
+                      <option value="GBP" {{selectedIf "GBP" userProfile.currency}}>GBP (£)</option>
+                      <option value="CAD" {{selectedIf "CAD" userProfile.currency}}>CAD (C$)</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="help">Default currency for displaying amounts.</p>
+              </div>
+            </div>
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Theme Preference</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select name="themePreference">
+                      <option value="auto" {{selectedIf "auto" userProfile.themePreference}}>Auto (System)</option>
+                      <option value="light" {{selectedIf "light" userProfile.themePreference}}>Light</option>
+                      <option value="dark" {{selectedIf "dark" userProfile.themePreference}}>Dark</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="help">Choose your preferred theme or follow system settings.</p>
+              </div>
+            </div>
+          </div>
+
+          <hr>
+
+          <h4 class="subtitle is-5">
+            <span class="icon-text">
+              <span class="icon">
+                <i class="fas fa-bell"></i>
+              </span>
+              <span>Notification Preferences</span>
+            </span>
+          </h4>
+
+          <div class="columns">
+            <div class="column">
+              <div class="field">
+                <div class="control">
+                  <label class="checkbox">
+                    <input type="checkbox" name="notifications.filingReminders" {{checkedIf userProfile.notifications.filingReminders}}>
+                    Filing deadline reminders
+                  </label>
+                </div>
+                <p class="help">Get notified when tax filings are due soon.</p>
+              </div>
+              
+              <div class="field">
+                <div class="control">
+                  <label class="checkbox">
+                    <input type="checkbox" name="notifications.transactionUpdates" {{checkedIf userProfile.notifications.transactionUpdates}}>
+                    Transaction import notifications
+                  </label>
+                </div>
+                <p class="help">Get notified when new transactions are imported.</p>
+              </div>
+            </div>
+            <div class="column">
+              <div class="field">
+                <div class="control">
+                  <label class="checkbox">
+                    <input type="checkbox" name="notifications.systemUpdates" {{checkedIf userProfile.notifications.systemUpdates}}>
+                    System updates and announcements
+                  </label>
+                </div>
+                <p class="help">Get notified about system maintenance and new features.</p>
+              </div>
+              
+              <div class="field">
+                <div class="control">
+                  <label class="checkbox">
+                    <input type="checkbox" name="notifications.emailDigest" {{checkedIf userProfile.notifications.emailDigest}}>
+                    Weekly email digest
+                  </label>
+                </div>
+                <p class="help">Receive a summary of activity via email weekly.</p>
+              </div>
+            </div>
+          </div>
+
+          <hr>
+
+          <h4 class="subtitle is-5">
+            <span class="icon-text">
+              <span class="icon">
+                <i class="fas fa-key"></i>
+              </span>
+              <span>Kintsugi API Configuration</span>
+            </span>
+          </h4>
+
+          <div class="columns">
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Production API Key</label>
+                <div class="control">
+                  <input class="input" type="text" name="kintsugiApiKeys.production" value="{{userProfile.kintsugiApiKeys.production}}" placeholder="Enter Production API Key">
+                </div>
+                <p class="help">API key for production Kintsugi environment.</p>
+              </div>
+            </div>
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Development API Key</label>
+                <div class="control">
+                  <input class="input" type="text" name="kintsugiApiKeys.development" value="{{userProfile.kintsugiApiKeys.development}}" placeholder="Enter Development API Key">
+                </div>
+                <p class="help">API key for development/staging Kintsugi environment.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Kintsugi Production Org ID</label>
+                <div class="control">
+                  <input class="input" type="text" name="kintsugiOrgIds.production" value="{{userProfile.kintsugiOrgIds.production}}" placeholder="Enter Production Organization ID">
+                </div>
+                <p class="help">Your organization ID for production Kintsugi environment.</p>
+              </div>
+            </div>
+            <div class="column is-half">
+              <div class="field">
+                <label class="label">Kintsugi Dev/Staging Org ID</label>
+                <div class="control">
+                  <input class="input" type="text" name="kintsugiOrgIds.development" value="{{userProfile.kintsugiOrgIds.development}}" placeholder="Enter Development Organization ID">
+                </div>
+                <p class="help">Your organization ID for development/staging Kintsugi environment.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="field is-grouped">
+            <div class="control">
+              <button class="button is-primary" type="submit">
+                <span class="icon">
+                  <i class="fas fa-save"></i>
+                </span>
+                <span>Save Settings</span>
+              </button>
+            </div>
+            <div class="control">
+              <button class="button is-light back-to-dashboard-btn" type="button">
+                <span>Cancel</span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</template>
+
